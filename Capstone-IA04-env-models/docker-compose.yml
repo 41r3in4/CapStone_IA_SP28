@@ -1,0 +1,8 @@
+services:
+  drift-models:
+    build: .
+    image: capstone-ia04-env-models:v1
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    working_dir: /app

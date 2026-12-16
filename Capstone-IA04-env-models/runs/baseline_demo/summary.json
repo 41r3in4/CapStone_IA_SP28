@@ -1,0 +1,105 @@
+{
+  "data_path": "data/synthetic_demo.csv",
+  "train_months": "2020-01..2020-12",
+  "test_months": "2021-01..2021-08",
+  "random_split_f1": {
+    "linear_svm": 0.9182,
+    "mlp": 0.9231
+  },
+  "temporal_split": {
+    "linear_svm": {
+      "model": "linear_svm",
+      "train_seconds": 0.0032,
+      "aut_f1": 0.6511,
+      "monthly": [
+        {
+          "month": "2021-01",
+          "samples": 200,
+          "f1": 0.8889
+        },
+        {
+          "month": "2021-02",
+          "samples": 200,
+          "f1": 0.8421
+        },
+        {
+          "month": "2021-03",
+          "samples": 200,
+          "f1": 0.7778
+        },
+        {
+          "month": "2021-04",
+          "samples": 200,
+          "f1": 0.7647
+        },
+        {
+          "month": "2021-05",
+          "samples": 200,
+          "f1": 0.7647
+        },
+        {
+          "month": "2021-06",
+          "samples": 200,
+          "f1": 0.4444
+        },
+        {
+          "month": "2021-07",
+          "samples": 200,
+          "f1": 0.4286
+        },
+        {
+          "month": "2021-08",
+          "samples": 200,
+          "f1": 0.1818
+        }
+      ]
+    },
+    "mlp": {
+      "model": "mlp",
+      "train_seconds": 0.113,
+      "aut_f1": 0.5785,
+      "monthly": [
+        {
+          "month": "2021-01",
+          "samples": 200,
+          "f1": 0.9474
+        },
+        {
+          "month": "2021-02",
+          "samples": 200,
+          "f1": 0.8649
+        },
+        {
+          "month": "2021-03",
+          "samples": 200,
+          "f1": 0.5806
+        },
+        {
+          "month": "2021-04",
+          "samples": 200,
+          "f1": 0.7647
+        },
+        {
+          "month": "2021-05",
+          "samples": 200,
+          "f1": 0.7647
+        },
+        {
+          "month": "2021-06",
+          "samples": 200,
+          "f1": 0.25
+        },
+        {
+          "month": "2021-07",
+          "samples": 200,
+          "f1": 0.3077
+        },
+        {
+          "month": "2021-08",
+          "samples": 200,
+          "f1": 0.087
+        }
+      ]
+    }
+  }
+}

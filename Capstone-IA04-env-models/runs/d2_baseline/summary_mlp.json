@@ -1,0 +1,87 @@
+{
+  "data_path": "data/gen_androzoo_drebin",
+  "total_samples": 47954,
+  "num_features": 16978,
+  "allowed_month_range": "2019-01..2021-12",
+  "train_months_count": 12,
+  "train_months": "2019-01..2020-11",
+  "test_months": "2020-12..2021-12",
+  "max_train_samples": null,
+  "random_split_f1": {
+    "mlp": 0.8735
+  },
+  "temporal_split": {
+    "mlp": {
+      "model": "mlp",
+      "train_seconds": 154.1492,
+      "aut_f1": 0.5988,
+      "monthly": [
+        {
+          "month": "2020-12",
+          "samples": 1575,
+          "f1": 0.6857
+        },
+        {
+          "month": "2021-01",
+          "samples": 1787,
+          "f1": 0.7547
+        },
+        {
+          "month": "2021-02",
+          "samples": 204,
+          "f1": 0.5926
+        },
+        {
+          "month": "2021-03",
+          "samples": 637,
+          "f1": 0.5769
+        },
+        {
+          "month": "2021-04",
+          "samples": 365,
+          "f1": 0.7429
+        },
+        {
+          "month": "2021-05",
+          "samples": 365,
+          "f1": 0.6471
+        },
+        {
+          "month": "2021-06",
+          "samples": 255,
+          "f1": 0.5652
+        },
+        {
+          "month": "2021-07",
+          "samples": 1275,
+          "f1": 0.5319
+        },
+        {
+          "month": "2021-08",
+          "samples": 890,
+          "f1": 0.6066
+        },
+        {
+          "month": "2021-09",
+          "samples": 1130,
+          "f1": 0.3947
+        },
+        {
+          "month": "2021-10",
+          "samples": 564,
+          "f1": 0.7143
+        },
+        {
+          "month": "2021-11",
+          "samples": 299,
+          "f1": 0.3226
+        },
+        {
+          "month": "2021-12",
+          "samples": 246,
+          "f1": 0.7857
+        }
+      ]
+    }
+  }
+}

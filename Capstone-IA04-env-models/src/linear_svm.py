@@ -10,17 +10,17 @@ class LinearSVMModel:
         self.max_iter = max_iter
         self.tol = tol
         self.seed = seed
-        self._use_sgd = False
+        self._use_sparse_sgd = False
         self.model = None
 
     def fit(self, X, y):
         y_arr = np.asarray(y).reshape(-1)
         n_samples, n_features = X.shape
 
-        if n_features >= 5000 and n_samples >= 5000:
-            self._use_sgd = True
+        if n_features >= 5000:
+            self._use_sparse_sgd = True
             X_in = X if sparse.issparse(X) else sparse.csr_matrix(np.asarray(X, dtype=np.float32))
-            alpha = 1.0 / max(self.c * n_samples, 1.0)
+            alpha = 1.0 / max(float(self.c) * max(int(n_samples), 1), 1.0)
             self.model = SGDClassifier(
                 loss="hinge",
                 penalty="l2",
@@ -32,7 +32,7 @@ class LinearSVMModel:
             )
             self.model.fit(X_in, y_arr)
         else:
-            self._use_sgd = False
+            self._use_sparse_sgd = False
             X_in = X.astype(np.float32) if sparse.issparse(X) else np.asarray(X, dtype=np.float32)
             self.model = LinearSVC(
                 C=self.c,
@@ -45,7 +45,7 @@ class LinearSVMModel:
         return self
 
     def _format_input(self, X):
-        if self._use_sgd:
+        if self._use_sparse_sgd:
             return X if sparse.issparse(X) else sparse.csr_matrix(np.asarray(X, dtype=np.float32))
         return X.astype(np.float32) if sparse.issparse(X) else np.asarray(X, dtype=np.float32)
 

@@ -77,6 +77,45 @@ def apply_scaler_chunked(X, center, scale, row_indices=None, chunk_size=1024):
     return out
 
 
+def _fit_model_from_indices(model_name, model, X, y_sub, row_indices, center, scale, chunk_size=1024):
+    idx_arr = np.asarray(row_indices)
+    if model_name == "linear_svm" and X.shape[1] >= 5000 and len(idx_arr) >= 5000:
+        from sklearn.linear_model import SGDClassifier
+
+        classes = np.array([0, 1], dtype=np.int8)
+        alpha = 1.0 / max(getattr(model, "c", 1.0) * len(idx_arr), 1.0)
+        sgd = SGDClassifier(
+            loss="hinge",
+            penalty="l2",
+            alpha=alpha,
+            max_iter=1,
+            tol=None,
+            random_state=getattr(model, "seed", 42),
+            n_jobs=1,
+        )
+        n_epochs = min(max(int(getattr(model, "max_iter", 1000) // 100), 5), 20)
+        rng = np.random.default_rng(getattr(model, "seed", 42))
+        for _ in range(n_epochs):
+            perm = rng.permutation(len(idx_arr))
+            for start in range(0, len(perm), chunk_size):
+                end = min(start + chunk_size, len(perm))
+                p_sel = perm[start:end]
+                blk = np.asarray(X[idx_arr[p_sel]], dtype=np.float32)
+                blk_s = sparse.csr_matrix((blk - center) / scale)
+                sgd.partial_fit(blk_s, y_sub[p_sel], classes=classes)
+                del blk, blk_s, p_sel
+        model._use_sgd = True
+        model.model = sgd
+        gc.collect()
+        return model
+
+    X_s = apply_scaler_chunked(X, center, scale, row_indices=idx_arr, chunk_size=chunk_size)
+    model.fit(X_s, y_sub)
+    del X_s
+    gc.collect()
+    return model
+
+
 def _extract_matrix(obj):
     if sparse.issparse(obj):
         return obj.toarray().astype(np.float32)
@@ -298,12 +337,11 @@ def evaluate_temporal(
         print(f"[INFO] Temporal Split -> {model_name}: giới hạn train còn {len(train_idx)} mẫu.", file=sys.stderr, flush=True)
 
     center, scale = fit_scaler_chunked(X, row_indices=train_idx)
-    X_train_s = apply_scaler_chunked(X, center, scale, row_indices=train_idx)
 
     start = time.perf_counter()
-    model.fit(X_train_s, y[train_idx])
+    _fit_model_from_indices(model_name, model, X, y[train_idx], train_idx, center, scale)
     train_seconds = time.perf_counter() - start
-    del X_train_s, train_idx
+    del train_idx
     gc.collect()
 
     pred_csv = out_dir / f"predictions_{model_name}.csv"
@@ -373,9 +411,8 @@ def evaluate_random(model_name, model, y, X, seed=42, max_train_samples=None):
         print(f"[INFO] Random Split -> {model_name}: giới hạn tập train còn {len(tr_idx)} mẫu.", file=sys.stderr, flush=True)
 
     center, scale = fit_scaler_chunked(X, row_indices=tr_idx)
-    X_tr_s = apply_scaler_chunked(X, center, scale, row_indices=tr_idx)
-    model.fit(X_tr_s, y[tr_idx])
-    del X_tr_s, tr_idx
+    _fit_model_from_indices(model_name, model, X, y[tr_idx], tr_idx, center, scale)
+    del tr_idx
     gc.collect()
 
     X_te_s = apply_scaler_chunked(X, center, scale, row_indices=te_idx)

@@ -1,1 +1,4 @@
 Capstone-IA04-env-models/data/gen_androzoo_drebin/** filter=lfs diff=lfs merge=lfs -text
+Capstone-IA04-env-models/data/gen_androzoo_drebin/*.csv filter=lfs diff=lfs merge=lfs -text
+Capstone-IA04-env-models/data/gen_apigraph_drebin/*.csv filter=lfs diff=lfs merge=lfs -text
+Capstone-IA04-env-models/data/gen_apigraph_drebin/** filter=lfs diff=lfs merge=lfs -text

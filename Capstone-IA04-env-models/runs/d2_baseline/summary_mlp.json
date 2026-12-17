@@ -13,7 +13,7 @@
   "temporal_split": {
     "mlp": {
       "model": "mlp",
-      "train_seconds": 154.1492,
+      "train_seconds": 169.923,
       "aut_f1": 0.5988,
       "monthly": [
         {

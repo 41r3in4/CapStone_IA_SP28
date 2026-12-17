@@ -14,7 +14,7 @@
   "temporal_split": {
     "linear_svm": {
       "model": "linear_svm",
-      "train_seconds": 19.7424,
+      "train_seconds": 21.2623,
       "aut_f1": 0.6935,
       "monthly": [
         {
@@ -326,7 +326,7 @@
     },
     "mlp": {
       "model": "mlp",
-      "train_seconds": 8.041,
+      "train_seconds": 10.2638,
       "aut_f1": 0.7149,
       "monthly": [
         {

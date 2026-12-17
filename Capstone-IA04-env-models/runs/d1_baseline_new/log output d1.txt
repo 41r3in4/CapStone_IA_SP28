@@ -1,0 +1,686 @@
+PS D:\CapStone_IA_SP28-main\CapStone_IA_SP28\Capstone-IA04-env-models> docker compose run --rm drift-models python -m src.run_experiment --data data/gen_apigraph_drebin --output runs/d1_baseline_new
+[+] run 1/1
+ ✔ Container capstone-ia04-env-models-drift-models-run-fa17f4a29306 Created                                                                             0.1s
+[INFO] Đang đọc 73 file .npz từ 'data/gen_apigraph_drebin'...
+[INFO] Đã nạp 5/73 file (2013-04_selected.npz)
+[INFO] Đã nạp 10/73 file (2013-09_selected.npz)
+[INFO] Đã nạp 15/73 file (2014-02_selected.npz)
+[INFO] Đã nạp 20/73 file (2014-07_selected.npz)
+[INFO] Đã nạp 25/73 file (2014-12_selected.npz)
+[INFO] Đã nạp 30/73 file (2015-05_selected.npz)
+[INFO] Đã nạp 35/73 file (2015-10_selected.npz)
+[INFO] Đã nạp 40/73 file (2016-03_selected.npz)
+[INFO] Đã nạp 45/73 file (2016-08_selected.npz)
+[INFO] Đã nạp 50/73 file (2017-01_selected.npz)
+[INFO] Đã nạp 55/73 file (2017-06_selected.npz)
+[INFO] Đã nạp 60/73 file (2017-11_selected.npz)
+[INFO] Đã nạp 65/73 file (2018-04_selected.npz)
+[INFO] Đã nạp 70/73 file (2018-09_selected.npz)
+[INFO] Đã nạp 73/73 file (2018-12_selected.npz)
+[INFO] Đang gộp ma trận đặc trưng (320315 x 1159)...
+[INFO] Đã gộp xong X=(320315, 1159), y=(320315,).
+[INFO] Khử trùng lặp trên 320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 25000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 50000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 75000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 100000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 125000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 150000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 175000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 200000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 225000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 250000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 275000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 300000/320315 mẫu...
+[INFO] Đã kiểm tra trùng lặp 320315/320315 mẫu...
+[INFO] Còn lại 161211 mẫu sau khử trùng lặp (malware=13396, benign=147815).
+[INFO] Đang chạy Random Split & Temporal Split cho: linear_svm, mlp...
+[INFO] Random Split -> linear_svm: đang chạy...
+[INFO] Random Split -> linear_svm: xong (f1=0.8733).
+[INFO] Temporal Split -> linear_svm: fit scaler & train...
+[INFO] Temporal Split -> linear_svm: xong (train=21.26s, aut_f1=0.693475).
+[INFO] Random Split -> mlp: đang chạy...
+[INFO] Random Split -> mlp: xong (f1=0.9002).
+[INFO] Temporal Split -> mlp: fit scaler & train...
+[INFO] Temporal Split -> mlp: xong (train=10.26s, aut_f1=0.71495).
+[INFO] Đã ghi kết quả tại: runs/d1_baseline_new/summary.json
+{
+  "data_path": "data/gen_apigraph_drebin",
+  "total_samples": 161211,
+  "num_features": 1159,
+  "allowed_month_range": "2012-01..2018-12",
+  "train_months_count": 12,
+  "train_months": "2012-01..2013-11",
+  "test_months": "2013-12..2018-12",
+  "max_train_samples": null,
+  "random_split_f1": {
+    "linear_svm": 0.8733,
+    "mlp": 0.9002
+  },
+  "temporal_split": {
+    "linear_svm": {
+      "model": "linear_svm",
+      "train_seconds": 21.2623,
+      "aut_f1": 0.6935,
+      "monthly": [
+        {
+          "month": "2013-12",
+          "samples": 2208,
+          "f1": 0.8442
+        },
+        {
+          "month": "2014-01",
+          "samples": 2252,
+          "f1": 0.8346
+        },
+        {
+          "month": "2014-02",
+          "samples": 2589,
+          "f1": 0.8944
+        },
+        {
+          "month": "2014-03",
+          "samples": 3081,
+          "f1": 0.8485
+        },
+        {
+          "month": "2014-04",
+          "samples": 2602,
+          "f1": 0.8224
+        },
+        {
+          "month": "2014-05",
+          "samples": 2496,
+          "f1": 0.8178
+        },
+        {
+          "month": "2014-06",
+          "samples": 2503,
+          "f1": 0.7832
+        },
+        {
+          "month": "2014-07",
+          "samples": 2492,
+          "f1": 0.7982
+        },
+        {
+          "month": "2014-08",
+          "samples": 2721,
+          "f1": 0.722
+        },
+        {
+          "month": "2014-09",
+          "samples": 2027,
+          "f1": 0.8085
+        },
+        {
+          "month": "2014-10",
+          "samples": 2210,
+          "f1": 0.8063
+        },
+        {
+          "month": "2014-11",
+          "samples": 2420,
+          "f1": 0.7793
+        },
+        {
+          "month": "2014-12",
+          "samples": 2366,
+          "f1": 0.7932
+        },
+        {
+          "month": "2015-01",
+          "samples": 2497,
+          "f1": 0.7768
+        },
+        {
+          "month": "2015-02",
+          "samples": 2492,
+          "f1": 0.7708
+        },
+        {
+          "month": "2015-03",
+          "samples": 2356,
+          "f1": 0.8192
+        },
+        {
+          "month": "2015-04",
+          "samples": 2296,
+          "f1": 0.7613
+        },
+        {
+          "month": "2015-05",
+          "samples": 2295,
+          "f1": 0.7786
+        },
+        {
+          "month": "2015-06",
+          "samples": 2249,
+          "f1": 0.7707
+        },
+        {
+          "month": "2015-07",
+          "samples": 2305,
+          "f1": 0.7594
+        },
+        {
+          "month": "2015-08",
+          "samples": 1616,
+          "f1": 0.7798
+        },
+        {
+          "month": "2015-09",
+          "samples": 2455,
+          "f1": 0.7532
+        },
+        {
+          "month": "2015-10",
+          "samples": 2648,
+          "f1": 0.7362
+        },
+        {
+          "month": "2015-11",
+          "samples": 2465,
+          "f1": 0.7206
+        },
+        {
+          "month": "2015-12",
+          "samples": 2688,
+          "f1": 0.7368
+        },
+        {
+          "month": "2016-01",
+          "samples": 2255,
+          "f1": 0.7273
+        },
+        {
+          "month": "2016-02",
+          "samples": 2531,
+          "f1": 0.7874
+        },
+        {
+          "month": "2016-03",
+          "samples": 2231,
+          "f1": 0.7431
+        },
+        {
+          "month": "2016-04",
+          "samples": 2510,
+          "f1": 0.7032
+        },
+        {
+          "month": "2016-05",
+          "samples": 2774,
+          "f1": 0.6937
+        },
+        {
+          "month": "2016-06",
+          "samples": 2484,
+          "f1": 0.6806
+        },
+        {
+          "month": "2016-07",
+          "samples": 2510,
+          "f1": 0.7363
+        },
+        {
+          "month": "2016-08",
+          "samples": 2774,
+          "f1": 0.7042
+        },
+        {
+          "month": "2016-09",
+          "samples": 2358,
+          "f1": 0.6693
+        },
+        {
+          "month": "2016-10",
+          "samples": 2692,
+          "f1": 0.6933
+        },
+        {
+          "month": "2016-11",
+          "samples": 1690,
+          "f1": 0.657
+        },
+        {
+          "month": "2016-12",
+          "samples": 1643,
+          "f1": 0.6772
+        },
+        {
+          "month": "2017-01",
+          "samples": 1631,
+          "f1": 0.6775
+        },
+        {
+          "month": "2017-02",
+          "samples": 1928,
+          "f1": 0.7249
+        },
+        {
+          "month": "2017-03",
+          "samples": 1812,
+          "f1": 0.6574
+        },
+        {
+          "month": "2017-04",
+          "samples": 854,
+          "f1": 0.5616
+        },
+        {
+          "month": "2017-05",
+          "samples": 534,
+          "f1": 0.6022
+        },
+        {
+          "month": "2017-06",
+          "samples": 589,
+          "f1": 0.6392
+        },
+        {
+          "month": "2017-07",
+          "samples": 788,
+          "f1": 0.7397
+        },
+        {
+          "month": "2017-08",
+          "samples": 1259,
+          "f1": 0.7273
+        },
+        {
+          "month": "2017-09",
+          "samples": 779,
+          "f1": 0.7521
+        },
+        {
+          "month": "2017-10",
+          "samples": 1404,
+          "f1": 0.6329
+        },
+        {
+          "month": "2017-11",
+          "samples": 498,
+          "f1": 0.7955
+        },
+        {
+          "month": "2017-12",
+          "samples": 677,
+          "f1": 0.7568
+        },
+        {
+          "month": "2018-01",
+          "samples": 831,
+          "f1": 0.6598
+        },
+        {
+          "month": "2018-02",
+          "samples": 784,
+          "f1": 0.624
+        },
+        {
+          "month": "2018-03",
+          "samples": 2235,
+          "f1": 0.5373
+        },
+        {
+          "month": "2018-04",
+          "samples": 1663,
+          "f1": 0.5
+        },
+        {
+          "month": "2018-05",
+          "samples": 1093,
+          "f1": 0.549
+        },
+        {
+          "month": "2018-06",
+          "samples": 1990,
+          "f1": 0.6507
+        },
+        {
+          "month": "2018-07",
+          "samples": 2257,
+          "f1": 0.5595
+        },
+        {
+          "month": "2018-08",
+          "samples": 1275,
+          "f1": 0.25
+        },
+        {
+          "month": "2018-09",
+          "samples": 2210,
+          "f1": 0.5773
+        },
+        {
+          "month": "2018-10",
+          "samples": 2462,
+          "f1": 0.3165
+        },
+        {
+          "month": "2018-11",
+          "samples": 1609,
+          "f1": 0.2258
+        },
+        {
+          "month": "2018-12",
+          "samples": 1307,
+          "f1": 0.25
+        }
+      ]
+    },
+    "mlp": {
+      "model": "mlp",
+      "train_seconds": 10.2638,
+      "aut_f1": 0.7149,
+      "monthly": [
+        {
+          "month": "2013-12",
+          "samples": 2208,
+          "f1": 0.8908
+        },
+        {
+          "month": "2014-01",
+          "samples": 2252,
+          "f1": 0.8423
+        },
+        {
+          "month": "2014-02",
+          "samples": 2589,
+          "f1": 0.898
+        },
+        {
+          "month": "2014-03",
+          "samples": 3081,
+          "f1": 0.859
+        },
+        {
+          "month": "2014-04",
+          "samples": 2602,
+          "f1": 0.8224
+        },
+        {
+          "month": "2014-05",
+          "samples": 2496,
+          "f1": 0.8212
+        },
+        {
+          "month": "2014-06",
+          "samples": 2503,
+          "f1": 0.8053
+        },
+        {
+          "month": "2014-07",
+          "samples": 2492,
+          "f1": 0.8142
+        },
+        {
+          "month": "2014-08",
+          "samples": 2721,
+          "f1": 0.7383
+        },
+        {
+          "month": "2014-09",
+          "samples": 2027,
+          "f1": 0.8153
+        },
+        {
+          "month": "2014-10",
+          "samples": 2210,
+          "f1": 0.7872
+        },
+        {
+          "month": "2014-11",
+          "samples": 2420,
+          "f1": 0.782
+        },
+        {
+          "month": "2014-12",
+          "samples": 2366,
+          "f1": 0.8116
+        },
+        {
+          "month": "2015-01",
+          "samples": 2497,
+          "f1": 0.7964
+        },
+        {
+          "month": "2015-02",
+          "samples": 2492,
+          "f1": 0.7909
+        },
+        {
+          "month": "2015-03",
+          "samples": 2356,
+          "f1": 0.8107
+        },
+        {
+          "month": "2015-04",
+          "samples": 2296,
+          "f1": 0.7738
+        },
+        {
+          "month": "2015-05",
+          "samples": 2295,
+          "f1": 0.797
+        },
+        {
+          "month": "2015-06",
+          "samples": 2249,
+          "f1": 0.795
+        },
+        {
+          "month": "2015-07",
+          "samples": 2305,
+          "f1": 0.798
+        },
+        {
+          "month": "2015-08",
+          "samples": 1616,
+          "f1": 0.8138
+        },
+        {
+          "month": "2015-09",
+          "samples": 2455,
+          "f1": 0.7882
+        },
+        {
+          "month": "2015-10",
+          "samples": 2648,
+          "f1": 0.7508
+        },
+        {
+          "month": "2015-11",
+          "samples": 2465,
+          "f1": 0.7681
+        },
+        {
+          "month": "2015-12",
+          "samples": 2688,
+          "f1": 0.7163
+        },
+        {
+          "month": "2016-01",
+          "samples": 2255,
+          "f1": 0.7564
+        },
+        {
+          "month": "2016-02",
+          "samples": 2531,
+          "f1": 0.8032
+        },
+        {
+          "month": "2016-03",
+          "samples": 2231,
+          "f1": 0.7744
+        },
+        {
+          "month": "2016-04",
+          "samples": 2510,
+          "f1": 0.7303
+        },
+        {
+          "month": "2016-05",
+          "samples": 2774,
+          "f1": 0.7311
+        },
+        {
+          "month": "2016-06",
+          "samples": 2484,
+          "f1": 0.6421
+        },
+        {
+          "month": "2016-07",
+          "samples": 2510,
+          "f1": 0.7298
+        },
+        {
+          "month": "2016-08",
+          "samples": 2774,
+          "f1": 0.7147
+        },
+        {
+          "month": "2016-09",
+          "samples": 2358,
+          "f1": 0.6693
+        },
+        {
+          "month": "2016-10",
+          "samples": 2692,
+          "f1": 0.6228
+        },
+        {
+          "month": "2016-11",
+          "samples": 1690,
+          "f1": 0.654
+        },
+        {
+          "month": "2016-12",
+          "samples": 1643,
+          "f1": 0.6768
+        },
+        {
+          "month": "2017-01",
+          "samples": 1631,
+          "f1": 0.7044
+        },
+        {
+          "month": "2017-02",
+          "samples": 1928,
+          "f1": 0.7683
+        },
+        {
+          "month": "2017-03",
+          "samples": 1812,
+          "f1": 0.6871
+        },
+        {
+          "month": "2017-04",
+          "samples": 854,
+          "f1": 0.6115
+        },
+        {
+          "month": "2017-05",
+          "samples": 534,
+          "f1": 0.6263
+        },
+        {
+          "month": "2017-06",
+          "samples": 589,
+          "f1": 0.6796
+        },
+        {
+          "month": "2017-07",
+          "samples": 788,
+          "f1": 0.7075
+        },
+        {
+          "month": "2017-08",
+          "samples": 1259,
+          "f1": 0.7133
+        },
+        {
+          "month": "2017-09",
+          "samples": 779,
+          "f1": 0.713
+        },
+        {
+          "month": "2017-10",
+          "samples": 1404,
+          "f1": 0.5349
+        },
+        {
+          "month": "2017-11",
+          "samples": 498,
+          "f1": 0.7529
+        },
+        {
+          "month": "2017-12",
+          "samples": 677,
+          "f1": 0.6964
+        },
+        {
+          "month": "2018-01",
+          "samples": 831,
+          "f1": 0.701
+        },
+        {
+          "month": "2018-02",
+          "samples": 784,
+          "f1": 0.6875
+        },
+        {
+          "month": "2018-03",
+          "samples": 2235,
+          "f1": 0.5806
+        },
+        {
+          "month": "2018-04",
+          "samples": 1663,
+          "f1": 0.5133
+        },
+        {
+          "month": "2018-05",
+          "samples": 1093,
+          "f1": 0.5825
+        },
+        {
+          "month": "2018-06",
+          "samples": 1990,
+          "f1": 0.6963
+        },
+        {
+          "month": "2018-07",
+          "samples": 2257,
+          "f1": 0.6331
+        },
+        {
+          "month": "2018-08",
+          "samples": 1275,
+          "f1": 0.3929
+        },
+        {
+          "month": "2018-09",
+          "samples": 2210,
+          "f1": 0.6127
+        },
+        {
+          "month": "2018-10",
+          "samples": 2462,
+          "f1": 0.4587
+        },
+        {
+          "month": "2018-11",
+          "samples": 1609,
+          "f1": 0.4789
+        },
+        {
+          "month": "2018-12",
+          "samples": 1307,
+          "f1": 0.4364
+        }
+      ]
+    }
+  }
+}

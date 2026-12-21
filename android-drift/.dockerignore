@@ -1,0 +1,15 @@
+**
+!requirements-baselines.txt
+!src/
+!src/**
+!driftlab/
+!driftlab/**
+!tests/
+!tests/**
+!configs/
+!configs/*.yaml
+!configs/splits/
+!configs/splits/*_demo.json
+!configs/splits/metadata_demo.csv
+**/__pycache__/
+**/*.local.json

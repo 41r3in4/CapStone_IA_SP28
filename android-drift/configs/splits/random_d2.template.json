@@ -1,0 +1,8 @@
+{
+  "input": "../../data/private/metadata_d2.csv",
+  "output": "../../data/splits/random_d2_s42",
+  "test_size": 0.2,
+  "validation_size": 0.0,
+  "seed": 42,
+  "expected_input_sha256": null
+}

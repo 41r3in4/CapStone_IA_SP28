@@ -10,7 +10,6 @@ import zipfile
 
 import numpy as np
 from numpy.lib import format as npformat
-from scipy import sparse
 
 SCHEMA = 'drebin-author-selected-v1'
 PATTERN = re.compile(r'([0-9]{4}-(?:0[1-9]|1[0-2]))(?:to([0-9]{4}-(?:0[1-9]|1[0-2])))?_selected\.npz')
@@ -209,6 +208,7 @@ def audit_directory(root, scan_features=True):
 
 def load_spec(path):
     """Load explicit, nonoverlapping periods only. Dense source is chunked into CSR."""
+    from scipy import sparse
     from .data import Dataset
     path=Path(path); spec=json.loads(path.read_text(encoding='utf-8'))
     if spec.get('feature_schema')!=SCHEMA: raise ValueError('Not a Drebin specification')

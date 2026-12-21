@@ -1,0 +1,5 @@
+{
+  "model": "both",
+  "method": "both",
+  "mlp_epochs": 25
+}

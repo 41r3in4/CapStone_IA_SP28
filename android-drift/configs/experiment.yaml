@@ -1,0 +1,5 @@
+{
+  "seed": 42,
+  "splits": "data/splits",
+  "results": "results/metrics"
+}

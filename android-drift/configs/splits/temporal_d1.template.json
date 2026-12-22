@@ -1,0 +1,11 @@
+{
+  "input": "../../data/private/metadata_d1.csv",
+  "output": "../../data/splits/temporal_d1",
+  "train_start": "2012-01",
+  "train_end": "2012-12",
+  "test_end": "2018-12",
+  "validation_months": 0,
+  "calibration_months": 0,
+  "allow_missing_months": false,
+  "expected_input_sha256": null
+}

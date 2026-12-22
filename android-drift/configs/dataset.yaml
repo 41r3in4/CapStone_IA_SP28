@@ -1,0 +1,4 @@
+{
+  "D1": {"folder": "gen_apigraph_drebin", "train_year": 2012, "last_year": 2018},
+  "D2": {"folder": "gen_androzoo_drebin", "train_year": 2019, "last_year": 2021}
+}

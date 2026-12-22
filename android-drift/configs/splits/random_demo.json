@@ -1,0 +1,8 @@
+{
+  "input": "metadata_demo.csv",
+  "output": "../../data/splits/random_demo",
+  "test_size": 0.2,
+  "validation_size": 0.1,
+  "seed": 42,
+  "expected_input_sha256": "dc73493b7c4785022f31aa8558a07bb6972033c065cc6ae2143b8b7a1ccdbf71"
+}

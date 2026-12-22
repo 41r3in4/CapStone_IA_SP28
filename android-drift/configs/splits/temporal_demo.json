@@ -1,0 +1,11 @@
+{
+  "input": "metadata_demo.csv",
+  "output": "../../data/splits/temporal_demo",
+  "train_start": "2019-01",
+  "train_end": "2019-12",
+  "test_end": "2021-12",
+  "validation_months": 0,
+  "calibration_months": 0,
+  "allow_missing_months": false,
+  "expected_input_sha256": "dc73493b7c4785022f31aa8558a07bb6972033c065cc6ae2143b8b7a1ccdbf71"
+}

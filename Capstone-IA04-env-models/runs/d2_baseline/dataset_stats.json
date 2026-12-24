@@ -1,0 +1,190 @@
+{
+  "raw_samples": null,
+  "clean_samples": 47954,
+  "removed_duplicates": null,
+  "retention_rate_pct": null,
+  "malware_samples": 3373,
+  "benign_samples": 44581,
+  "malware_rate": 0.0703,
+  "benign_rate": 0.9297,
+  "imbalance_ratio": 13.22,
+  "monthly_counts": [
+    {
+      "month": "2019-01",
+      "samples": 23651,
+      "malware": 2187,
+      "benign": 21464,
+      "malware_rate": 0.0925
+    },
+    {
+      "month": "2020-01",
+      "samples": 1341,
+      "malware": 74,
+      "benign": 1267,
+      "malware_rate": 0.0552
+    },
+    {
+      "month": "2020-02",
+      "samples": 1379,
+      "malware": 76,
+      "benign": 1303,
+      "malware_rate": 0.0551
+    },
+    {
+      "month": "2020-03",
+      "samples": 1649,
+      "malware": 93,
+      "benign": 1556,
+      "malware_rate": 0.0564
+    },
+    {
+      "month": "2020-04",
+      "samples": 1433,
+      "malware": 94,
+      "benign": 1339,
+      "malware_rate": 0.0656
+    },
+    {
+      "month": "2020-05",
+      "samples": 1710,
+      "malware": 87,
+      "benign": 1623,
+      "malware_rate": 0.0509
+    },
+    {
+      "month": "2020-06",
+      "samples": 995,
+      "malware": 100,
+      "benign": 895,
+      "malware_rate": 0.1005
+    },
+    {
+      "month": "2020-07",
+      "samples": 1967,
+      "malware": 31,
+      "benign": 1936,
+      "malware_rate": 0.0158
+    },
+    {
+      "month": "2020-08",
+      "samples": 1802,
+      "malware": 43,
+      "benign": 1759,
+      "malware_rate": 0.0239
+    },
+    {
+      "month": "2020-09",
+      "samples": 1114,
+      "malware": 50,
+      "benign": 1064,
+      "malware_rate": 0.0449
+    },
+    {
+      "month": "2020-10",
+      "samples": 758,
+      "malware": 37,
+      "benign": 721,
+      "malware_rate": 0.0488
+    },
+    {
+      "month": "2020-11",
+      "samples": 563,
+      "malware": 37,
+      "benign": 526,
+      "malware_rate": 0.0657
+    },
+    {
+      "month": "2020-12",
+      "samples": 1575,
+      "malware": 23,
+      "benign": 1552,
+      "malware_rate": 0.0146
+    },
+    {
+      "month": "2021-01",
+      "samples": 1787,
+      "malware": 60,
+      "benign": 1727,
+      "malware_rate": 0.0336
+    },
+    {
+      "month": "2021-02",
+      "samples": 204,
+      "malware": 19,
+      "benign": 185,
+      "malware_rate": 0.0931
+    },
+    {
+      "month": "2021-03",
+      "samples": 637,
+      "malware": 35,
+      "benign": 602,
+      "malware_rate": 0.0549
+    },
+    {
+      "month": "2021-04",
+      "samples": 365,
+      "malware": 22,
+      "benign": 343,
+      "malware_rate": 0.0603
+    },
+    {
+      "month": "2021-05",
+      "samples": 365,
+      "malware": 44,
+      "benign": 321,
+      "malware_rate": 0.1205
+    },
+    {
+      "month": "2021-06",
+      "samples": 255,
+      "malware": 33,
+      "benign": 222,
+      "malware_rate": 0.1294
+    },
+    {
+      "month": "2021-07",
+      "samples": 1275,
+      "malware": 53,
+      "benign": 1222,
+      "malware_rate": 0.0416
+    },
+    {
+      "month": "2021-08",
+      "samples": 890,
+      "malware": 68,
+      "benign": 822,
+      "malware_rate": 0.0764
+    },
+    {
+      "month": "2021-09",
+      "samples": 1130,
+      "malware": 44,
+      "benign": 1086,
+      "malware_rate": 0.0389
+    },
+    {
+      "month": "2021-10",
+      "samples": 564,
+      "malware": 30,
+      "benign": 534,
+      "malware_rate": 0.0532
+    },
+    {
+      "month": "2021-11",
+      "samples": 299,
+      "malware": 18,
+      "benign": 281,
+      "malware_rate": 0.0602
+    },
+    {
+      "month": "2021-12",
+      "samples": 246,
+      "malware": 15,
+      "benign": 231,
+      "malware_rate": 0.061
+    }
+  ],
+  "data_path": "data/gen_androzoo_drebin",
+  "num_features": 16978
+}

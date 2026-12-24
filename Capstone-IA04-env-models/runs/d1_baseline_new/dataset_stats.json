@@ -1,0 +1,526 @@
+{
+  "raw_samples": null,
+  "clean_samples": 161211,
+  "removed_duplicates": null,
+  "retention_rate_pct": null,
+  "malware_samples": 13396,
+  "benign_samples": 147815,
+  "malware_rate": 0.0831,
+  "benign_rate": 0.9169,
+  "imbalance_ratio": 11.03,
+  "monthly_counts": [
+    {
+      "month": "2012-01",
+      "samples": 17646,
+      "malware": 1447,
+      "benign": 16199,
+      "malware_rate": 0.082
+    },
+    {
+      "month": "2013-01",
+      "samples": 2150,
+      "malware": 195,
+      "benign": 1955,
+      "malware_rate": 0.0907
+    },
+    {
+      "month": "2013-02",
+      "samples": 1709,
+      "malware": 175,
+      "benign": 1534,
+      "malware_rate": 0.1024
+    },
+    {
+      "month": "2013-03",
+      "samples": 2003,
+      "malware": 227,
+      "benign": 1776,
+      "malware_rate": 0.1133
+    },
+    {
+      "month": "2013-04",
+      "samples": 1959,
+      "malware": 174,
+      "benign": 1785,
+      "malware_rate": 0.0888
+    },
+    {
+      "month": "2013-05",
+      "samples": 2227,
+      "malware": 199,
+      "benign": 2028,
+      "malware_rate": 0.0894
+    },
+    {
+      "month": "2013-06",
+      "samples": 1569,
+      "malware": 149,
+      "benign": 1420,
+      "malware_rate": 0.095
+    },
+    {
+      "month": "2013-07",
+      "samples": 1196,
+      "malware": 91,
+      "benign": 1105,
+      "malware_rate": 0.0761
+    },
+    {
+      "month": "2013-08",
+      "samples": 1340,
+      "malware": 159,
+      "benign": 1181,
+      "malware_rate": 0.1187
+    },
+    {
+      "month": "2013-09",
+      "samples": 2753,
+      "malware": 363,
+      "benign": 2390,
+      "malware_rate": 0.1319
+    },
+    {
+      "month": "2013-10",
+      "samples": 2777,
+      "malware": 331,
+      "benign": 2446,
+      "malware_rate": 0.1192
+    },
+    {
+      "month": "2013-11",
+      "samples": 2632,
+      "malware": 340,
+      "benign": 2292,
+      "malware_rate": 0.1292
+    },
+    {
+      "month": "2013-12",
+      "samples": 2208,
+      "malware": 248,
+      "benign": 1960,
+      "malware_rate": 0.1123
+    },
+    {
+      "month": "2014-01",
+      "samples": 2252,
+      "malware": 289,
+      "benign": 1963,
+      "malware_rate": 0.1283
+    },
+    {
+      "month": "2014-02",
+      "samples": 2589,
+      "malware": 358,
+      "benign": 2231,
+      "malware_rate": 0.1383
+    },
+    {
+      "month": "2014-03",
+      "samples": 3081,
+      "malware": 324,
+      "benign": 2757,
+      "malware_rate": 0.1052
+    },
+    {
+      "month": "2014-04",
+      "samples": 2602,
+      "malware": 266,
+      "benign": 2336,
+      "malware_rate": 0.1022
+    },
+    {
+      "month": "2014-05",
+      "samples": 2496,
+      "malware": 245,
+      "benign": 2251,
+      "malware_rate": 0.0982
+    },
+    {
+      "month": "2014-06",
+      "samples": 2503,
+      "malware": 250,
+      "benign": 2253,
+      "malware_rate": 0.0999
+    },
+    {
+      "month": "2014-07",
+      "samples": 2492,
+      "malware": 245,
+      "benign": 2247,
+      "malware_rate": 0.0983
+    },
+    {
+      "month": "2014-08",
+      "samples": 2721,
+      "malware": 294,
+      "benign": 2427,
+      "malware_rate": 0.108
+    },
+    {
+      "month": "2014-09",
+      "samples": 2027,
+      "malware": 231,
+      "benign": 1796,
+      "malware_rate": 0.114
+    },
+    {
+      "month": "2014-10",
+      "samples": 2210,
+      "malware": 207,
+      "benign": 2003,
+      "malware_rate": 0.0937
+    },
+    {
+      "month": "2014-11",
+      "samples": 2420,
+      "malware": 231,
+      "benign": 2189,
+      "malware_rate": 0.0955
+    },
+    {
+      "month": "2014-12",
+      "samples": 2366,
+      "malware": 230,
+      "benign": 2136,
+      "malware_rate": 0.0972
+    },
+    {
+      "month": "2015-01",
+      "samples": 2497,
+      "malware": 255,
+      "benign": 2242,
+      "malware_rate": 0.1021
+    },
+    {
+      "month": "2015-02",
+      "samples": 2492,
+      "malware": 223,
+      "benign": 2269,
+      "malware_rate": 0.0895
+    },
+    {
+      "month": "2015-03",
+      "samples": 2356,
+      "malware": 257,
+      "benign": 2099,
+      "malware_rate": 0.1091
+    },
+    {
+      "month": "2015-04",
+      "samples": 2296,
+      "malware": 186,
+      "benign": 2110,
+      "malware_rate": 0.081
+    },
+    {
+      "month": "2015-05",
+      "samples": 2295,
+      "malware": 232,
+      "benign": 2063,
+      "malware_rate": 0.1011
+    },
+    {
+      "month": "2015-06",
+      "samples": 2249,
+      "malware": 179,
+      "benign": 2070,
+      "malware_rate": 0.0796
+    },
+    {
+      "month": "2015-07",
+      "samples": 2305,
+      "malware": 214,
+      "benign": 2091,
+      "malware_rate": 0.0928
+    },
+    {
+      "month": "2015-08",
+      "samples": 1616,
+      "malware": 161,
+      "benign": 1455,
+      "malware_rate": 0.0996
+    },
+    {
+      "month": "2015-09",
+      "samples": 2455,
+      "malware": 225,
+      "benign": 2230,
+      "malware_rate": 0.0916
+    },
+    {
+      "month": "2015-10",
+      "samples": 2648,
+      "malware": 182,
+      "benign": 2466,
+      "malware_rate": 0.0687
+    },
+    {
+      "month": "2015-11",
+      "samples": 2465,
+      "malware": 71,
+      "benign": 2394,
+      "malware_rate": 0.0288
+    },
+    {
+      "month": "2015-12",
+      "samples": 2688,
+      "malware": 121,
+      "benign": 2567,
+      "malware_rate": 0.045
+    },
+    {
+      "month": "2016-01",
+      "samples": 2255,
+      "malware": 178,
+      "benign": 2077,
+      "malware_rate": 0.0789
+    },
+    {
+      "month": "2016-02",
+      "samples": 2531,
+      "malware": 214,
+      "benign": 2317,
+      "malware_rate": 0.0846
+    },
+    {
+      "month": "2016-03",
+      "samples": 2231,
+      "malware": 159,
+      "benign": 2072,
+      "malware_rate": 0.0713
+    },
+    {
+      "month": "2016-04",
+      "samples": 2510,
+      "malware": 159,
+      "benign": 2351,
+      "malware_rate": 0.0633
+    },
+    {
+      "month": "2016-05",
+      "samples": 2774,
+      "malware": 188,
+      "benign": 2586,
+      "malware_rate": 0.0678
+    },
+    {
+      "month": "2016-06",
+      "samples": 2484,
+      "malware": 103,
+      "benign": 2381,
+      "malware_rate": 0.0415
+    },
+    {
+      "month": "2016-07",
+      "samples": 2510,
+      "malware": 205,
+      "benign": 2305,
+      "malware_rate": 0.0817
+    },
+    {
+      "month": "2016-08",
+      "samples": 2774,
+      "malware": 188,
+      "benign": 2586,
+      "malware_rate": 0.0678
+    },
+    {
+      "month": "2016-09",
+      "samples": 2358,
+      "malware": 151,
+      "benign": 2207,
+      "malware_rate": 0.064
+    },
+    {
+      "month": "2016-10",
+      "samples": 2692,
+      "malware": 119,
+      "benign": 2573,
+      "malware_rate": 0.0442
+    },
+    {
+      "month": "2016-11",
+      "samples": 1690,
+      "malware": 120,
+      "benign": 1570,
+      "malware_rate": 0.071
+    },
+    {
+      "month": "2016-12",
+      "samples": 1643,
+      "malware": 154,
+      "benign": 1489,
+      "malware_rate": 0.0937
+    },
+    {
+      "month": "2017-01",
+      "samples": 1631,
+      "malware": 188,
+      "benign": 1443,
+      "malware_rate": 0.1153
+    },
+    {
+      "month": "2017-02",
+      "samples": 1928,
+      "malware": 181,
+      "benign": 1747,
+      "malware_rate": 0.0939
+    },
+    {
+      "month": "2017-03",
+      "samples": 1812,
+      "malware": 171,
+      "benign": 1641,
+      "malware_rate": 0.0944
+    },
+    {
+      "month": "2017-04",
+      "samples": 854,
+      "malware": 95,
+      "benign": 759,
+      "malware_rate": 0.1112
+    },
+    {
+      "month": "2017-05",
+      "samples": 534,
+      "malware": 63,
+      "benign": 471,
+      "malware_rate": 0.118
+    },
+    {
+      "month": "2017-06",
+      "samples": 589,
+      "malware": 61,
+      "benign": 528,
+      "malware_rate": 0.1036
+    },
+    {
+      "month": "2017-07",
+      "samples": 788,
+      "malware": 88,
+      "benign": 700,
+      "malware_rate": 0.1117
+    },
+    {
+      "month": "2017-08",
+      "samples": 1259,
+      "malware": 80,
+      "benign": 1179,
+      "malware_rate": 0.0635
+    },
+    {
+      "month": "2017-09",
+      "samples": 779,
+      "malware": 60,
+      "benign": 719,
+      "malware_rate": 0.077
+    },
+    {
+      "month": "2017-10",
+      "samples": 1404,
+      "malware": 50,
+      "benign": 1354,
+      "malware_rate": 0.0356
+    },
+    {
+      "month": "2017-11",
+      "samples": 498,
+      "malware": 50,
+      "benign": 448,
+      "malware_rate": 0.1004
+    },
+    {
+      "month": "2017-12",
+      "samples": 677,
+      "malware": 54,
+      "benign": 623,
+      "malware_rate": 0.0798
+    },
+    {
+      "month": "2018-01",
+      "samples": 831,
+      "malware": 56,
+      "benign": 775,
+      "malware_rate": 0.0674
+    },
+    {
+      "month": "2018-02",
+      "samples": 784,
+      "malware": 74,
+      "benign": 710,
+      "malware_rate": 0.0944
+    },
+    {
+      "month": "2018-03",
+      "samples": 2235,
+      "malware": 74,
+      "benign": 2161,
+      "malware_rate": 0.0331
+    },
+    {
+      "month": "2018-04",
+      "samples": 1663,
+      "malware": 52,
+      "benign": 1611,
+      "malware_rate": 0.0313
+    },
+    {
+      "month": "2018-05",
+      "samples": 1093,
+      "malware": 53,
+      "benign": 1040,
+      "malware_rate": 0.0485
+    },
+    {
+      "month": "2018-06",
+      "samples": 1990,
+      "malware": 160,
+      "benign": 1830,
+      "malware_rate": 0.0804
+    },
+    {
+      "month": "2018-07",
+      "samples": 2257,
+      "malware": 75,
+      "benign": 2182,
+      "malware_rate": 0.0332
+    },
+    {
+      "month": "2018-08",
+      "samples": 1275,
+      "malware": 25,
+      "benign": 1250,
+      "malware_rate": 0.0196
+    },
+    {
+      "month": "2018-09",
+      "samples": 2210,
+      "malware": 83,
+      "benign": 2127,
+      "malware_rate": 0.0376
+    },
+    {
+      "month": "2018-10",
+      "samples": 2462,
+      "malware": 42,
+      "benign": 2420,
+      "malware_rate": 0.0171
+    },
+    {
+      "month": "2018-11",
+      "samples": 1609,
+      "malware": 33,
+      "benign": 1576,
+      "malware_rate": 0.0205
+    },
+    {
+      "month": "2018-12",
+      "samples": 1307,
+      "malware": 16,
+      "benign": 1291,
+      "malware_rate": 0.0122
+    }
+  ],
+  "data_path": "data/gen_apigraph_drebin",
+  "num_features": 1159
+}

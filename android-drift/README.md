@@ -1,8 +1,18 @@
 # Android Drift - Project capstone khởi đầu
 
-Project chạy được cho vòng **kiểm thử trước, cập nhật sau** trên dữ liệu đặc trưng theo tháng. Đây là bộ nền thực nghiệm, chưa phải bản hoàn tất toàn bộ đề cương, chưa phải chương trình quét APK và chưa được xác thực trên dữ liệu Android thật.
+**Random và B0** — [Chạy Random Baseline và B0 trên D1, D2 bằng PowerShell](docs/RANDOM_AND_B0.md). Hướng dẫn gồm cài Python, chia dữ liệu, chạy SVM và MLP, kiểm tra dự đoán và xuất bảng tổng hợp.
 
-B → E đã bổ sung công cụ và kiểm thử: xem [hướng dẫn Windows](docs/STAGES_B_E.md), [tiến độ và giới hạn](docs/IMPLEMENTATION_STATUS.md) và [bằng chứng kiểm thử](VERIFICATION.json). Synthetic và dữ liệu thật có cấu hình riêng. Chưa chạy nghiên cứu Android thật.
+**B1** — [Huấn luyện lại B1 hằng tháng và mỗi 6 tháng](docs/B1_RETRAINING.md). Dùng lại Temporal Split và kết quả B0 để so sánh AUT, thời gian cập nhật và số nhãn.
+
+**Kết quả sơ bộ** — [Báo cáo RQ1](docs/RQ1_random_b0_b1_seed42.pdf) · [Bảng F1](results/metrics/f1_b0_b1_seed42.xlsx) · [Biểu đồ](results/figures/)
+
+**Bộ chia dữ liệu Review 1** xem [hướng dẫn chạy từ GitHub](docs/DATA_SPLITTING.md).
+Random Split và Temporal Split chạy bằng Python 3.11+. Ví dụ CSV dùng thư viện
+chuẩn. Đọc trực tiếp D1/D2 dạng NPZ cần NumPy. Xem [lệnh chạy D1 và D2](../README.md).
+
+Project chạy được cho vòng **kiểm thử trước, cập nhật sau** trên dữ liệu đặc trưng theo tháng. Đây là bộ nền thực nghiệm, chưa phải bản hoàn tất toàn bộ đề cương, chưa phải chương trình quét APK và chưa hoàn thành đánh giá chính thức trên nhiều seed.
+
+B → E đã bổ sung công cụ và kiểm thử: xem [hướng dẫn Windows](docs/STAGES_B_E.md), [tiến độ và giới hạn](docs/IMPLEMENTATION_STATUS.md) và [bằng chứng kiểm thử](VERIFICATION.json). Synthetic và dữ liệu thật có cấu hình riêng. Kết quả thử nghiệm trên đặc trưng D1 và D2 nằm trong báo cáo RQ1 ở trên.
 
 ## 1. Chạy ngay trên Windows
 

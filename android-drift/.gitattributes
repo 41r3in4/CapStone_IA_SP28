@@ -1,2 +1,8 @@
 *.apk filter=lfs diff=lfs merge=lfs -text
 *.npz filter=lfs diff=lfs merge=lfs -text
+
+# Portable splitter source, example data and configs on every OS.
+src/baselines/random_split.py text eol=lf
+src/preprocessing/temporal_split.py text eol=lf
+configs/splits/*.json text eol=lf
+configs/splits/*.csv text eol=lf

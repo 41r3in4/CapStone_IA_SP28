@@ -1,5 +1,7 @@
 # Android Drift - Project capstone khởi đầu
 
+**IA04 (Tùng)** — [Dựng môi trường và chạy thử SVM, MLP](docs/IA04.md) bằng Docker Compose hoặc Python 3.12. [Báo cáo Review 1](docs/Tung_report.md).
+
 **Random và B0** — [Chạy Random Baseline và B0 trên D1, D2 bằng PowerShell](docs/RANDOM_AND_B0.md). Hướng dẫn gồm cài Python, chia dữ liệu, chạy SVM và MLP, kiểm tra dự đoán và xuất bảng tổng hợp.
 
 **B1** — [Huấn luyện lại B1 hằng tháng và mỗi 6 tháng](docs/B1_RETRAINING.md). Dùng lại Temporal Split và kết quả B0 để so sánh AUT, thời gian cập nhật và số nhãn.

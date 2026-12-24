@@ -20,3 +20,5 @@ results/logs/*
 !results/logs/.gitkeep
 experiments/*/
 .ipynb_checkpoints/
+*.pyc
+.env

@@ -1,0 +1,161 @@
+{
+  "data_source": "data/synthetic_demo.csv",
+  "n_samples": 6000,
+  "n_features": 64,
+  "seed": 42,
+  "mlp_device": "cpu",
+  "train_months": "2020-01..2020-12",
+  "test_months": "2021-01..2021-12",
+  "prediction_columns": [
+    "sample_id",
+    "month",
+    "y_true",
+    "y_pred",
+    "score",
+    "model",
+    "seed"
+  ],
+  "random_split_f1": {
+    "linear_svm": 0.9793,
+    "mlp": 0.9874
+  },
+  "temporal_split": {
+    "linear_svm": {
+      "model": "linear_svm",
+      "seed": 42,
+      "train_seconds": 0.0087,
+      "aut_f1": 0.6151,
+      "monthly": [
+        {
+          "month": "2021-01",
+          "samples": 250,
+          "f1": 0.96
+        },
+        {
+          "month": "2021-02",
+          "samples": 250,
+          "f1": 1.0
+        },
+        {
+          "month": "2021-03",
+          "samples": 250,
+          "f1": 0.9583
+        },
+        {
+          "month": "2021-04",
+          "samples": 250,
+          "f1": 0.913
+        },
+        {
+          "month": "2021-05",
+          "samples": 250,
+          "f1": 0.8936
+        },
+        {
+          "month": "2021-06",
+          "samples": 250,
+          "f1": 0.8095
+        },
+        {
+          "month": "2021-07",
+          "samples": 250,
+          "f1": 0.5294
+        },
+        {
+          "month": "2021-08",
+          "samples": 250,
+          "f1": 0.3871
+        },
+        {
+          "month": "2021-09",
+          "samples": 250,
+          "f1": 0.3333
+        },
+        {
+          "month": "2021-10",
+          "samples": 250,
+          "f1": 0.2759
+        },
+        {
+          "month": "2021-11",
+          "samples": 250,
+          "f1": 0.1481
+        },
+        {
+          "month": "2021-12",
+          "samples": 250,
+          "f1": 0.0769
+        }
+      ]
+    },
+    "mlp": {
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 0.5705,
+      "aut_f1": 0.6936,
+      "monthly": [
+        {
+          "month": "2021-01",
+          "samples": 250,
+          "f1": 1.0
+        },
+        {
+          "month": "2021-02",
+          "samples": 250,
+          "f1": 1.0
+        },
+        {
+          "month": "2021-03",
+          "samples": 250,
+          "f1": 1.0
+        },
+        {
+          "month": "2021-04",
+          "samples": 250,
+          "f1": 0.9583
+        },
+        {
+          "month": "2021-05",
+          "samples": 250,
+          "f1": 0.9583
+        },
+        {
+          "month": "2021-06",
+          "samples": 250,
+          "f1": 0.8636
+        },
+        {
+          "month": "2021-07",
+          "samples": 250,
+          "f1": 0.75
+        },
+        {
+          "month": "2021-08",
+          "samples": 250,
+          "f1": 0.5714
+        },
+        {
+          "month": "2021-09",
+          "samples": 250,
+          "f1": 0.4375
+        },
+        {
+          "month": "2021-10",
+          "samples": 250,
+          "f1": 0.2759
+        },
+        {
+          "month": "2021-11",
+          "samples": 250,
+          "f1": 0.2759
+        },
+        {
+          "month": "2021-12",
+          "samples": 250,
+          "f1": 0.0769
+        }
+      ]
+    }
+  },
+  "plot_path": "runs/baseline_demo/f1_over_time.png"
+}

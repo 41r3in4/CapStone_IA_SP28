@@ -18,9 +18,9 @@ Các kết quả dưới đây dùng seed 42 và MLP 1 epoch. D1 có 72 tháng k
 
 | Thư mục | Nội dung |
 |---|---|
-| `configs/` | `dataset.yaml` chọn thư mục và năm của D1, D2. `baseline.yaml` đặt mô hình, chu kỳ và epoch mặc định. `experiment.yaml` đặt seed và thư mục đầu ra. Ba file dùng cú pháp JSON hợp lệ trong YAML 1.2 để đọc bằng thư viện chuẩn. |
+| `configs/` | `dataset.yaml` chọn thư mục và năm của D1, D2, D3. `baseline.yaml` đặt mô hình, chu kỳ và epoch mặc định. `experiment.yaml` đặt seed và thư mục đầu ra. Ba file dùng cú pháp JSON hợp lệ trong YAML 1.2 để đọc bằng thư viện chuẩn. |
 | `src/` | `datasets/` đọc dữ liệu, `preprocessing/` chia theo thời gian, `models/` huấn luyện, `baselines/` chạy Random, B0, B1 và `evaluation/` tính chỉ số, xác minh kết quả. |
-| `data/` | Dữ liệu NPZ giữ nguyên vị trí theo nhánh chính. `raw/` và `processed/` dành cho bước chuẩn bị dữ liệu. `splits/` chứa tập chia cục bộ. |
+| `data/` | Thư mục thống nhất cho cả 3 bộ dữ liệu qua Git LFS: `gen_apigraph_drebin/` (D1), `gen_androzoo_drebin/` (D2) và `lamda_baseline_2013_2025/` (D3 – LAMDA Parquet + `metadata.csv`). `raw/` và `processed/` dành cho bước chuẩn bị dữ liệu. `splits/` chứa tập chia cục bộ. |
 | `results/` | `figures/` và `metrics/` chứa hình và bảng tổng hợp. Mỗi lượt chạy tạo thư mục riêng trong `metrics/b0/` hoặc `metrics/b1/`. Git bỏ qua dữ liệu từng lượt và `logs/`. |
 | `docs/`, `tests/` | Hướng dẫn và kiểm thử. `experiments/`, `notebooks/` và `src/visualization/` dành cho phần mở rộng của nhóm. |
 

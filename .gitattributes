@@ -1,2 +1,0 @@
-Dataset/LAMDA_Baseline_2013-2025/*.parquet filter=lfs diff=lfs merge=lfs -text
-Dataset/LAMDA_Baseline_2013-2025/metadata.csv filter=lfs diff=lfs merge=lfs -text

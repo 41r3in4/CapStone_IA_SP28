@@ -1,5 +1,7 @@
 *.apk filter=lfs diff=lfs merge=lfs -text
 *.npz filter=lfs diff=lfs merge=lfs -text
+*.parquet filter=lfs diff=lfs merge=lfs -text
+data/lamda_baseline_2013_2025/metadata.csv filter=lfs diff=lfs merge=lfs -text
 
 # Portable splitter source, example data and configs on every OS.
 src/baselines/random_split.py text eol=lf

@@ -7,13 +7,11 @@ Phát hiện mã độc Android bền vững trước trôi dạt khái niệm.
 1. [Chia dữ liệu](android-malware-drift/docs/DATA_SPLITTING.md) để tạo tập Random và Temporal từ cùng nguồn.
 2. [Chạy Random và B0](android-malware-drift/docs/RANDOM_AND_B0.md) với SVM và MLP. Nếu đã tạo đủ hai tập chia theo lệnh NPZ bên dưới, chuyển đến bước kiểm tra trong mục 3.2 và 4.2.
 3. [Chạy B1](android-malware-drift/docs/B1_RETRAINING.md) với cùng seed và tập Temporal. So sánh với B0 sau khi xác minh kết quả.
-4. [Đánh giá hiệu năng & Phân tích RQ1](android-malware-drift/docs/RQ1_EVALUATION.md) bằng Evaluation System (AUT, kiểm chứng H1, kiểm định Wilcoxon–Holm, Bootstrap 95% CI, báo cáo LaTeX/MD và 5 bộ biểu đồ chuẩn bài báo) trực tiếp từ kết quả B0/B1 của D1 và D2.
+4. [Mô-đun AUT & Kiểm thử C1–C3](android-malware-drift/docs/RQ1_EVALUATION.md) theo Đề cương IA27SP-08 bản 12/2026 (Giai đoạn Chuẩn bị — Thịnh, Huyền: AUT hình thang, AUT đa cửa sổ 12 tháng, kiểm thử C1–C3 `fail_fast`, khử trùng lặp vector và cách ly tập kiểm định / hiệu chỉnh / giám sát).
 
-### Kết quả thử nghiệm RQ1 (đã khử trùng lặp vector `--deduplicate-vectors`)
+### Mô-đun đánh giá chuẩn Đề cương 12/2026
 
-Các kết quả dưới đây dùng seed 42, MLP 1 epoch và lọc vector trùng lặp (`--deduplicate-vectors`). D1 có 72 tháng kiểm thử, D2 có 24 tháng. Đây là lần chạy thử trên dữ liệu sạch trước khi tổng hợp nhiều seed.
-
-[Báo cáo Evaluation System RQ1 (D1 & D2)](android-malware-drift/results/rq1/full_d1_d2/RQ1_ANALYSIS_REPORT.md) · [Bảng số liệu & LaTeX](android-malware-drift/results/rq1/full_d1_d2/tables/) · [Biểu đồ RQ1 (PNG & PDF)](android-malware-drift/results/rq1/full_d1_d2/figures/)
+Xem hướng dẫn chi tiết tại [RQ1_EVALUATION.md](android-malware-drift/docs/RQ1_EVALUATION.md), cấu hình tại [rq1_config.yaml](android-malware-drift/configs/rq1_config.yaml) và bộ kiểm thử tự động tại [test_rq1_evaluation.py](android-malware-drift/tests/test_rq1_evaluation.py).
 
 ### Cấu trúc trong `android-malware-drift/`
 

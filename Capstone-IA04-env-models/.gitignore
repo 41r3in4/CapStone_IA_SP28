@@ -1,9 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-data/*.csv
-data/*.npz
-runs/*
-!runs/.gitkeep
-!data/.gitkeep
-.env

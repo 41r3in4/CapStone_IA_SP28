@@ -12,9 +12,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     && rm -rf /var/lib/apt/lists/*
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+COPY requirements-torch.txt .
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu -r requirements-torch.txt
 
+COPY driftlab/ ./driftlab/
+COPY configs/ ./configs/
 COPY src/ ./src/
 COPY tests/ ./tests/
 

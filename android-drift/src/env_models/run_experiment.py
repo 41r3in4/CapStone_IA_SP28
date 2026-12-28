@@ -9,9 +9,9 @@ import numpy as np
 from sklearn.metrics import f1_score
 from sklearn.model_selection import train_test_split
 
-from src.linear_svm import LinearSVMModel
-from src.mlp_model import MLPModel
-from src.synthetic_data import (
+from src.env_models.linear_svm import LinearSVMModel
+from src.env_models.mlp_model import MLPModel
+from src.env_models.synthetic_data import (
     apply_scaler,
     fit_train_only_scaler,
     generate_synthetic_csv,

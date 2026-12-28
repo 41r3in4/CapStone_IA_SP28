@@ -19,12 +19,12 @@ Các kết quả dưới đây dùng seed 42 và MLP 1 epoch. D1 có 72 tháng k
 | Thư mục | Nội dung |
 |---|---|
 | `configs/` | `dataset.yaml` chọn thư mục và năm của D1, D2, D3. `baseline.yaml` đặt mô hình, chu kỳ và epoch mặc định. `experiment.yaml` đặt seed và thư mục đầu ra. Ba file dùng cú pháp JSON hợp lệ trong YAML 1.2 để đọc bằng thư viện chuẩn. |
-| `src/` | `datasets/` đọc dữ liệu, `preprocessing/` chia theo thời gian, `models/` huấn luyện, `baselines/` chạy Random, B0, B1 và `evaluation/` tính chỉ số, xác minh kết quả. |
+| `src/` | `datasets/` đọc dữ liệu, `preprocessing/` chia theo thời gian, `models/` huấn luyện, `baselines/` chạy Random, B0, B1, `evaluation/` tính chỉ số/xác minh kết quả và `env_models/` (Linear SVM + PyTorch MLP + synthetic runner gộp từ `Capstone-IA04-env-models`). |
 | `data/` | Thư mục thống nhất cho cả 3 bộ dữ liệu qua Git LFS: `gen_apigraph_drebin/` (D1), `gen_androzoo_drebin/` (D2) và `lamda_baseline_2013_2025/` (D3 – LAMDA Parquet + `metadata.csv`). `raw/` và `processed/` dành cho bước chuẩn bị dữ liệu. `splits/` chứa tập chia cục bộ. |
 | `results/` | `figures/` và `metrics/` chứa hình và bảng tổng hợp. Mỗi lượt chạy tạo thư mục riêng trong `metrics/b0/` hoặc `metrics/b1/`. Git bỏ qua dữ liệu từng lượt và `logs/`. |
-| `docs/`, `tests/` | Hướng dẫn và kiểm thử. `experiments/`, `notebooks/` và `src/visualization/` dành cho phần mở rộng của nhóm. |
+| `docs/`, `tests/` | Hướng dẫn (gồm `ENV_MODELS.md` cho môi trường PyTorch/Docker Compose) và kiểm thử. `experiments/`, `notebooks/` và `src/visualization/` dành cho phần mở rộng của nhóm. |
 
-Mã trong `src/` dùng lại `driftlab/` của nhóm. Giữ hai thư mục cùng cấp khi chuyển cấu trúc. Bộ thư viện cố định cho Python 3.12 nằm trong `requirements-baselines.txt`. File `requirements.txt` vẫn phục vụ luồng chạy tối thiểu của dự án.
+Mã trong `src/` dùng lại `driftlab/` của nhóm. Giữ hai thư mục cùng cấp khi chuyển cấu trúc. Bộ thư viện cố định cho Python 3.12 (baseline nhẹ) nằm trong `requirements-baselines.txt`; môi trường PyTorch đầy đủ dùng `requirements-torch.txt`, `Dockerfile.torch` và `docker-compose.yml`. File `requirements.txt` vẫn phục vụ luồng chạy tối thiểu của dự án.
 
 Để kiểm tra lịch B1 bằng Docker từ gốc repo, chạy hai lệnh sau. Image chỉ chứa mã, cấu hình và ví dụ nhỏ.
 

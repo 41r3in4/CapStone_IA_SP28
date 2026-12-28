@@ -32,26 +32,26 @@ Capstone-IA04-env-models/
     └── test_models.py       # Unit tests (5/5 passing)
 ```
 
-## Quick Start (Docker)
+## Quick Start (Docker, run inside `android-drift/`)
 ```bash
 # 1. Build image
-docker build -t capstone-ia04-env-models:v1 .
+docker build -f Dockerfile.torch -t android-drift-torch:v1 .
 
 # 2. Run unit tests inside container
-docker run --rm capstone-ia04-env-models:v1
+docker run --rm android-drift-torch:v1
 
 # 3. Run Linear SVM vs. PyTorch MLP benchmark (outputs saved to ./runs/baseline_demo)
-docker run --rm -v "${PWD}/data:/app/data" -v "${PWD}/runs:/app/runs" capstone-ia04-env-models:v1 python -m src.run_experiment
+docker run --rm -v "${PWD}/data:/app/data" -v "${PWD}/runs:/app/runs" android-drift-torch:v1 python -m src.env_models.run_experiment
 ```
 
-## Quick Start (Local Python 3.11)
+## Quick Start (Local Python 3.11, run inside `android-drift/`)
 ```powershell
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+pip install -r requirements-torch.txt
 python -c "import torch; print('CUDA available:', torch.cuda.is_available())"
 python -m unittest discover -s tests -v
-python -m src.run_experiment --output runs/baseline_demo
+python -m src.env_models.run_experiment --output runs/baseline_demo
 ```
 
 ## Outputs

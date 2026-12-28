@@ -1,4 +1,5 @@
 import csv
+import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
@@ -6,15 +7,18 @@ from pathlib import Path
 import numpy as np
 from scipy import sparse
 
-from src.linear_svm import LinearSVMModel
-from src.mlp_model import MLPModel
-from src.run_experiment import PREDICTION_FIELDS, run_all
-from src.synthetic_data import (
+from src.env_models.linear_svm import LinearSVMModel
+from src.env_models.synthetic_data import (
     generate_synthetic_csv,
     load_csr_dataset,
     load_synthetic_csv,
     save_csr_dataset,
 )
+
+HAS_TORCH = importlib.util.find_spec("torch") is not None
+if HAS_TORCH:
+    from src.env_models.mlp_model import MLPModel
+    from src.env_models.run_experiment import PREDICTION_FIELDS, run_all
 
 
 class ModelBaselineTests(unittest.TestCase):
@@ -67,6 +71,7 @@ class ModelBaselineTests(unittest.TestCase):
         self.assertEqual(svm_csr.score_samples(X_csr).shape, (100,))
         self.assertGreater((svm_csr.predict(X_csr) == y).mean(), 0.95)
 
+    @unittest.skipUnless(HAS_TORCH, "PyTorch not installed; install requirements-torch.txt")
     def test_pytorch_mlp_dense_and_csr_encode_proba(self):
         rng = np.random.default_rng(1)
         X = np.vstack([rng.normal(-1.0, 0.4, (90, 16)), rng.normal(1.0, 0.4, (30, 16))]).astype(
@@ -110,6 +115,7 @@ class ModelBaselineTests(unittest.TestCase):
         self.assertEqual(mlp_csr.encode(X_csr).shape, (120, 16))
         self.assertGreater((mlp_csr.predict(X_csr) == y).mean(), 0.95)
 
+    @unittest.skipUnless(HAS_TORCH, "PyTorch not installed; install requirements-torch.txt")
     def test_end_to_end_experiment_runner_and_csv_contract(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

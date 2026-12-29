@@ -1,0 +1,258 @@
+{
+  "files": [
+    "2013_test.parquet",
+    "2013_train.parquet",
+    "2014_test.parquet",
+    "2014_train.parquet",
+    "2016_test.parquet",
+    "2016_train.parquet",
+    "2017_test.parquet",
+    "2017_train.parquet",
+    "2018_test.parquet",
+    "2018_train.parquet",
+    "2019_test.parquet",
+    "2019_train.parquet",
+    "2020_test.parquet",
+    "2020_train.parquet",
+    "2021_test.parquet",
+    "2021_train.parquet",
+    "2022_test.parquet",
+    "2022_train.parquet",
+    "2023_test.parquet",
+    "2023_train.parquet",
+    "2024_test.parquet",
+    "2024_train.parquet",
+    "2025_test.parquet",
+    "2025_train.parquet"
+  ],
+  "seed": 42,
+  "months": {
+    "2021-01": {
+      "raw": 3696,
+      "malware": 556,
+      "selected": 3489,
+      "selected_malware": 349
+    },
+    "2021-02": {
+      "raw": 2701,
+      "malware": 336,
+      "selected": 2628,
+      "selected_malware": 263
+    },
+    "2021-03": {
+      "raw": 4656,
+      "malware": 664,
+      "selected": 4436,
+      "selected_malware": 444
+    },
+    "2021-04": {
+      "raw": 4519,
+      "malware": 643,
+      "selected": 4307,
+      "selected_malware": 431
+    },
+    "2021-05": {
+      "raw": 4286,
+      "malware": 565,
+      "selected": 4134,
+      "selected_malware": 413
+    },
+    "2021-06": {
+      "raw": 4197,
+      "malware": 520,
+      "selected": 4086,
+      "selected_malware": 409
+    },
+    "2021-07": {
+      "raw": 4288,
+      "malware": 563,
+      "selected": 4139,
+      "selected_malware": 414
+    },
+    "2021-08": {
+      "raw": 4972,
+      "malware": 564,
+      "selected": 4898,
+      "selected_malware": 490
+    },
+    "2021-09": {
+      "raw": 4408,
+      "malware": 471,
+      "selected": 4374,
+      "selected_malware": 437
+    },
+    "2021-10": {
+      "raw": 4602,
+      "malware": 410,
+      "selected": 4100,
+      "selected_malware": 410
+    },
+    "2021-11": {
+      "raw": 26260,
+      "malware": 21976,
+      "selected": 4760,
+      "selected_malware": 476
+    },
+    "2021-12": {
+      "raw": 12570,
+      "malware": 8359,
+      "selected": 4679,
+      "selected_malware": 468
+    },
+    "2022-01": {
+      "raw": 3911,
+      "malware": 420,
+      "selected": 3879,
+      "selected_malware": 388
+    },
+    "2022-02": {
+      "raw": 3638,
+      "malware": 229,
+      "selected": 2290,
+      "selected_malware": 229
+    },
+    "2022-03": {
+      "raw": 3938,
+      "malware": 128,
+      "selected": 1280,
+      "selected_malware": 128
+    },
+    "2022-04": {
+      "raw": 25222,
+      "malware": 21040,
+      "selected": 4647,
+      "selected_malware": 465
+    },
+    "2022-05": {
+      "raw": 12436,
+      "malware": 9068,
+      "selected": 3742,
+      "selected_malware": 374
+    },
+    "2022-06": {
+      "raw": 5964,
+      "malware": 1617,
+      "selected": 4830,
+      "selected_malware": 483
+    },
+    "2022-07": {
+      "raw": 4530,
+      "malware": 997,
+      "selected": 3926,
+      "selected_malware": 393
+    },
+    "2022-08": {
+      "raw": 10478,
+      "malware": 7251,
+      "selected": 3586,
+      "selected_malware": 359
+    },
+    "2022-09": {
+      "raw": 3666,
+      "malware": 156,
+      "selected": 1560,
+      "selected_malware": 156
+    },
+    "2022-10": {
+      "raw": 4212,
+      "malware": 378,
+      "selected": 3780,
+      "selected_malware": 378
+    },
+    "2022-11": {
+      "raw": 4120,
+      "malware": 250,
+      "selected": 2500,
+      "selected_malware": 250
+    },
+    "2022-12": {
+      "raw": 4301,
+      "malware": 114,
+      "selected": 1140,
+      "selected_malware": 114
+    },
+    "2023-01": {
+      "raw": 5317,
+      "malware": 291,
+      "selected": 2910,
+      "selected_malware": 291
+    },
+    "2023-02": {
+      "raw": 5175,
+      "malware": 462,
+      "selected": 4620,
+      "selected_malware": 462
+    },
+    "2023-03": {
+      "raw": 5599,
+      "malware": 286,
+      "selected": 2860,
+      "selected_malware": 286
+    },
+    "2023-04": {
+      "raw": 3378,
+      "malware": 195,
+      "selected": 1950,
+      "selected_malware": 195
+    },
+    "2023-05": {
+      "raw": 2477,
+      "malware": 253,
+      "selected": 2471,
+      "selected_malware": 247
+    },
+    "2023-06": {
+      "raw": 2543,
+      "malware": 195,
+      "selected": 1950,
+      "selected_malware": 195
+    },
+    "2023-07": {
+      "raw": 2925,
+      "malware": 188,
+      "selected": 1880,
+      "selected_malware": 188
+    },
+    "2023-08": {
+      "raw": 2834,
+      "malware": 147,
+      "selected": 1470,
+      "selected_malware": 147
+    },
+    "2023-09": {
+      "raw": 3083,
+      "malware": 168,
+      "selected": 1680,
+      "selected_malware": 168
+    },
+    "2023-10": {
+      "raw": 3845,
+      "malware": 201,
+      "selected": 2010,
+      "selected_malware": 201
+    },
+    "2023-11": {
+      "raw": 8587,
+      "malware": 3281,
+      "selected": 5896,
+      "selected_malware": 590
+    },
+    "2023-12": {
+      "raw": 8591,
+      "malware": 2225,
+      "selected": 7073,
+      "selected_malware": 707
+    }
+  },
+  "duplicate_hashes": 0,
+  "metadata_check": {
+    "rows": 221925,
+    "missing": 0,
+    "duplicate_metadata": 0,
+    "added_mismatch": 0,
+    "month_mismatch": 0,
+    "label_mismatch": 0
+  },
+  "timestamp": "year_month compared with added, event semantics unverified",
+  "variance_filter": "fit period unknown"
+}

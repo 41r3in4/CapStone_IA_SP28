@@ -1,0 +1,1378 @@
+{
+  "dataset": "D1",
+  "model": "svm",
+  "seed": 42,
+  "train_size": 14112,
+  "test_months": 66,
+  "protocol": "V2",
+  "Random": {
+    "train_seconds": 0.11376429999654647,
+    "backend": "LinearSVC"
+  },
+  "B0": {
+    "train_seconds": 0.09358779999456601,
+    "backend": "LinearSVC"
+  },
+  "aut_f1": 0.6149824455601504,
+  "rolling_f1": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 55,
+    "mean": 0.6211268735183084,
+    "std": 0.048124741302293134,
+    "min": 0.45767941927489153,
+    "max": 0.7136489334455125,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2013-07",
+        "end_month": "2014-06",
+        "aut": 0.7136489334455125
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2013-08",
+        "end_month": "2014-07",
+        "aut": 0.7008693590411592
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2013-09",
+        "end_month": "2014-08",
+        "aut": 0.6822939726845402
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2013-10",
+        "end_month": "2014-09",
+        "aut": 0.6659544770317705
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2013-11",
+        "end_month": "2014-10",
+        "aut": 0.6551403250682469
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2013-12",
+        "end_month": "2014-11",
+        "aut": 0.6446535748943859
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2014-01",
+        "end_month": "2014-12",
+        "aut": 0.6399414421073868
+      },
+      {
+        "window_id": 8,
+        "start_idx": 8,
+        "end_idx": 19,
+        "start_month": "2014-02",
+        "end_month": "2015-01",
+        "aut": 0.6406948920595577
+      },
+      {
+        "window_id": 9,
+        "start_idx": 9,
+        "end_idx": 20,
+        "start_month": "2014-03",
+        "end_month": "2015-02",
+        "aut": 0.6421373924792025
+      },
+      {
+        "window_id": 10,
+        "start_idx": 10,
+        "end_idx": 21,
+        "start_month": "2014-04",
+        "end_month": "2015-03",
+        "aut": 0.6456942534147451
+      },
+      {
+        "window_id": 11,
+        "start_idx": 11,
+        "end_idx": 22,
+        "start_month": "2014-05",
+        "end_month": "2015-04",
+        "aut": 0.647034708031491
+      },
+      {
+        "window_id": 12,
+        "start_idx": 12,
+        "end_idx": 23,
+        "start_month": "2014-06",
+        "end_month": "2015-05",
+        "aut": 0.650452051019229
+      },
+      {
+        "window_id": 13,
+        "start_idx": 13,
+        "end_idx": 24,
+        "start_month": "2014-07",
+        "end_month": "2015-06",
+        "aut": 0.6582690788467876
+      },
+      {
+        "window_id": 14,
+        "start_idx": 14,
+        "end_idx": 25,
+        "start_month": "2014-08",
+        "end_month": "2015-07",
+        "aut": 0.6642506213374314
+      },
+      {
+        "window_id": 15,
+        "start_idx": 15,
+        "end_idx": 26,
+        "start_month": "2014-09",
+        "end_month": "2015-08",
+        "aut": 0.6688403123023485
+      },
+      {
+        "window_id": 16,
+        "start_idx": 16,
+        "end_idx": 27,
+        "start_month": "2014-10",
+        "end_month": "2015-09",
+        "aut": 0.6714320973157901
+      },
+      {
+        "window_id": 17,
+        "start_idx": 17,
+        "end_idx": 28,
+        "start_month": "2014-11",
+        "end_month": "2015-10",
+        "aut": 0.672579043306264
+      },
+      {
+        "window_id": 18,
+        "start_idx": 18,
+        "end_idx": 29,
+        "start_month": "2014-12",
+        "end_month": "2015-11",
+        "aut": 0.6665681308943223
+      },
+      {
+        "window_id": 19,
+        "start_idx": 19,
+        "end_idx": 30,
+        "start_month": "2015-01",
+        "end_month": "2015-12",
+        "aut": 0.6537887942814916
+      },
+      {
+        "window_id": 20,
+        "start_idx": 20,
+        "end_idx": 31,
+        "start_month": "2015-02",
+        "end_month": "2016-01",
+        "aut": 0.6461706832140132
+      },
+      {
+        "window_id": 21,
+        "start_idx": 21,
+        "end_idx": 32,
+        "start_month": "2015-03",
+        "end_month": "2016-02",
+        "aut": 0.6442221944054887
+      },
+      {
+        "window_id": 22,
+        "start_idx": 22,
+        "end_idx": 33,
+        "start_month": "2015-04",
+        "end_month": "2016-03",
+        "aut": 0.6448826973714724
+      },
+      {
+        "window_id": 23,
+        "start_idx": 23,
+        "end_idx": 34,
+        "start_month": "2015-05",
+        "end_month": "2016-04",
+        "aut": 0.6403082993841707
+      },
+      {
+        "window_id": 24,
+        "start_idx": 24,
+        "end_idx": 35,
+        "start_month": "2015-06",
+        "end_month": "2016-05",
+        "aut": 0.6314335923966564
+      },
+      {
+        "window_id": 25,
+        "start_idx": 25,
+        "end_idx": 36,
+        "start_month": "2015-07",
+        "end_month": "2016-06",
+        "aut": 0.6212635563267631
+      },
+      {
+        "window_id": 26,
+        "start_idx": 26,
+        "end_idx": 37,
+        "start_month": "2015-08",
+        "end_month": "2016-07",
+        "aut": 0.6151844349252971
+      },
+      {
+        "window_id": 27,
+        "start_idx": 27,
+        "end_idx": 38,
+        "start_month": "2015-09",
+        "end_month": "2016-08",
+        "aut": 0.61708084183938
+      },
+      {
+        "window_id": 28,
+        "start_idx": 28,
+        "end_idx": 39,
+        "start_month": "2015-10",
+        "end_month": "2016-09",
+        "aut": 0.6166362180590789
+      },
+      {
+        "window_id": 29,
+        "start_idx": 29,
+        "end_idx": 40,
+        "start_month": "2015-11",
+        "end_month": "2016-10",
+        "aut": 0.6205284608968792
+      },
+      {
+        "window_id": 30,
+        "start_idx": 30,
+        "end_idx": 41,
+        "start_month": "2015-12",
+        "end_month": "2016-11",
+        "aut": 0.6289457778359501
+      },
+      {
+        "window_id": 31,
+        "start_idx": 31,
+        "end_idx": 42,
+        "start_month": "2016-01",
+        "end_month": "2016-12",
+        "aut": 0.631495980859019
+      },
+      {
+        "window_id": 32,
+        "start_idx": 32,
+        "end_idx": 43,
+        "start_month": "2016-02",
+        "end_month": "2017-01",
+        "aut": 0.6270398252489637
+      },
+      {
+        "window_id": 33,
+        "start_idx": 33,
+        "end_idx": 44,
+        "start_month": "2016-03",
+        "end_month": "2017-02",
+        "aut": 0.6228619196398898
+      },
+      {
+        "window_id": 34,
+        "start_idx": 34,
+        "end_idx": 45,
+        "start_month": "2016-04",
+        "end_month": "2017-03",
+        "aut": 0.6224992879526541
+      },
+      {
+        "window_id": 35,
+        "start_idx": 35,
+        "end_idx": 46,
+        "start_month": "2016-05",
+        "end_month": "2017-04",
+        "aut": 0.6162468548276581
+      },
+      {
+        "window_id": 36,
+        "start_idx": 36,
+        "end_idx": 47,
+        "start_month": "2016-06",
+        "end_month": "2017-05",
+        "aut": 0.614851519237096
+      },
+      {
+        "window_id": 37,
+        "start_idx": 37,
+        "end_idx": 48,
+        "start_month": "2016-07",
+        "end_month": "2017-06",
+        "aut": 0.6135637611537844
+      },
+      {
+        "window_id": 38,
+        "start_idx": 38,
+        "end_idx": 49,
+        "start_month": "2016-08",
+        "end_month": "2017-07",
+        "aut": 0.6083376725611686
+      },
+      {
+        "window_id": 39,
+        "start_idx": 39,
+        "end_idx": 50,
+        "start_month": "2016-09",
+        "end_month": "2017-08",
+        "aut": 0.6120595246615336
+      },
+      {
+        "window_id": 40,
+        "start_idx": 40,
+        "end_idx": 51,
+        "start_month": "2016-10",
+        "end_month": "2017-09",
+        "aut": 0.6175522711391636
+      },
+      {
+        "window_id": 41,
+        "start_idx": 41,
+        "end_idx": 52,
+        "start_month": "2016-11",
+        "end_month": "2017-10",
+        "aut": 0.6111708300827999
+      },
+      {
+        "window_id": 42,
+        "start_idx": 42,
+        "end_idx": 53,
+        "start_month": "2016-12",
+        "end_month": "2017-11",
+        "aut": 0.6020422147782477
+      },
+      {
+        "window_id": 43,
+        "start_idx": 43,
+        "end_idx": 54,
+        "start_month": "2017-01",
+        "end_month": "2017-12",
+        "aut": 0.6057468375032815
+      },
+      {
+        "window_id": 44,
+        "start_idx": 44,
+        "end_idx": 55,
+        "start_month": "2017-02",
+        "end_month": "2018-01",
+        "aut": 0.6073805015584977
+      },
+      {
+        "window_id": 45,
+        "start_idx": 45,
+        "end_idx": 56,
+        "start_month": "2017-03",
+        "end_month": "2018-02",
+        "aut": 0.6028956907300252
+      },
+      {
+        "window_id": 46,
+        "start_idx": 46,
+        "end_idx": 57,
+        "start_month": "2017-04",
+        "end_month": "2018-03",
+        "aut": 0.5996458055211813
+      },
+      {
+        "window_id": 47,
+        "start_idx": 47,
+        "end_idx": 58,
+        "start_month": "2017-05",
+        "end_month": "2018-04",
+        "aut": 0.5926781886372207
+      },
+      {
+        "window_id": 48,
+        "start_idx": 48,
+        "end_idx": 59,
+        "start_month": "2017-06",
+        "end_month": "2018-05",
+        "aut": 0.5839030287923016
+      },
+      {
+        "window_id": 49,
+        "start_idx": 49,
+        "end_idx": 60,
+        "start_month": "2017-07",
+        "end_month": "2018-06",
+        "aut": 0.5776453704725373
+      },
+      {
+        "window_id": 50,
+        "start_idx": 50,
+        "end_idx": 61,
+        "start_month": "2017-08",
+        "end_month": "2018-07",
+        "aut": 0.5680645276739206
+      },
+      {
+        "window_id": 51,
+        "start_idx": 51,
+        "end_idx": 62,
+        "start_month": "2017-09",
+        "end_month": "2018-08",
+        "aut": 0.5377393066185635
+      },
+      {
+        "window_id": 52,
+        "start_idx": 52,
+        "end_idx": 63,
+        "start_month": "2017-10",
+        "end_month": "2018-09",
+        "aut": 0.518898929171185
+      },
+      {
+        "window_id": 53,
+        "start_idx": 53,
+        "end_idx": 64,
+        "start_month": "2017-11",
+        "end_month": "2018-10",
+        "aut": 0.5139550102804591
+      },
+      {
+        "window_id": 54,
+        "start_idx": 54,
+        "end_idx": 65,
+        "start_month": "2017-12",
+        "end_month": "2018-11",
+        "aut": 0.4851235489141066
+      },
+      {
+        "window_id": 55,
+        "start_idx": 55,
+        "end_idx": 66,
+        "start_month": "2018-01",
+        "end_month": "2018-12",
+        "aut": 0.45767941927489153
+      }
+    ]
+  },
+  "aut_fnr": 0.4235700679320458,
+  "rolling_fnr": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 55,
+    "mean": 0.4234384909498572,
+    "std": 0.04275067158677616,
+    "min": 0.35798192752919095,
+    "max": 0.5182915815607024,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2013-07",
+        "end_month": "2014-06",
+        "aut": 0.35798192752919095
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2013-08",
+        "end_month": "2014-07",
+        "aut": 0.37103096966487414
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2013-09",
+        "end_month": "2014-08",
+        "aut": 0.39030101153003643
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2013-10",
+        "end_month": "2014-09",
+        "aut": 0.4061854297036945
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2013-11",
+        "end_month": "2014-10",
+        "aut": 0.413041795305566
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2013-12",
+        "end_month": "2014-11",
+        "aut": 0.4172462792019999
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2014-01",
+        "end_month": "2014-12",
+        "aut": 0.4176862670927699
+      },
+      {
+        "window_id": 8,
+        "start_idx": 8,
+        "end_idx": 19,
+        "start_month": "2014-02",
+        "end_month": "2015-01",
+        "aut": 0.41376058009577366
+      },
+      {
+        "window_id": 9,
+        "start_idx": 9,
+        "end_idx": 20,
+        "start_month": "2014-03",
+        "end_month": "2015-02",
+        "aut": 0.411421720014232
+      },
+      {
+        "window_id": 10,
+        "start_idx": 10,
+        "end_idx": 21,
+        "start_month": "2014-04",
+        "end_month": "2015-03",
+        "aut": 0.40887425171248926
+      },
+      {
+        "window_id": 11,
+        "start_idx": 11,
+        "end_idx": 22,
+        "start_month": "2014-05",
+        "end_month": "2015-04",
+        "aut": 0.4081876948070054
+      },
+      {
+        "window_id": 12,
+        "start_idx": 12,
+        "end_idx": 23,
+        "start_month": "2014-06",
+        "end_month": "2015-05",
+        "aut": 0.4041751457424551
+      },
+      {
+        "window_id": 13,
+        "start_idx": 13,
+        "end_idx": 24,
+        "start_month": "2014-07",
+        "end_month": "2015-06",
+        "aut": 0.39389941743837975
+      },
+      {
+        "window_id": 14,
+        "start_idx": 14,
+        "end_idx": 25,
+        "start_month": "2014-08",
+        "end_month": "2015-07",
+        "aut": 0.38474645990420436
+      },
+      {
+        "window_id": 15,
+        "start_idx": 15,
+        "end_idx": 26,
+        "start_month": "2014-09",
+        "end_month": "2015-08",
+        "aut": 0.378960894459548
+      },
+      {
+        "window_id": 16,
+        "start_idx": 16,
+        "end_idx": 27,
+        "start_month": "2014-10",
+        "end_month": "2015-09",
+        "aut": 0.3786426554396163
+      },
+      {
+        "window_id": 17,
+        "start_idx": 17,
+        "end_idx": 28,
+        "start_month": "2014-11",
+        "end_month": "2015-10",
+        "aut": 0.3779489450076277
+      },
+      {
+        "window_id": 18,
+        "start_idx": 18,
+        "end_idx": 29,
+        "start_month": "2014-12",
+        "end_month": "2015-11",
+        "aut": 0.37560992224177575
+      },
+      {
+        "window_id": 19,
+        "start_idx": 19,
+        "end_idx": 30,
+        "start_month": "2015-01",
+        "end_month": "2015-12",
+        "aut": 0.3774749658737806
+      },
+      {
+        "window_id": 20,
+        "start_idx": 20,
+        "end_idx": 31,
+        "start_month": "2015-02",
+        "end_month": "2016-01",
+        "aut": 0.3814011570859085
+      },
+      {
+        "window_id": 21,
+        "start_idx": 21,
+        "end_idx": 32,
+        "start_month": "2015-03",
+        "end_month": "2016-02",
+        "aut": 0.3824369874392514
+      },
+      {
+        "window_id": 22,
+        "start_idx": 22,
+        "end_idx": 33,
+        "start_month": "2015-04",
+        "end_month": "2016-03",
+        "aut": 0.3787159610138629
+      },
+      {
+        "window_id": 23,
+        "start_idx": 23,
+        "end_idx": 34,
+        "start_month": "2015-05",
+        "end_month": "2016-04",
+        "aut": 0.3781481352675647
+      },
+      {
+        "window_id": 24,
+        "start_idx": 24,
+        "end_idx": 35,
+        "start_month": "2015-06",
+        "end_month": "2016-05",
+        "aut": 0.3832919168580016
+      },
+      {
+        "window_id": 25,
+        "start_idx": 25,
+        "end_idx": 36,
+        "start_month": "2015-07",
+        "end_month": "2016-06",
+        "aut": 0.3912628602786716
+      },
+      {
+        "window_id": 26,
+        "start_idx": 26,
+        "end_idx": 37,
+        "start_month": "2015-08",
+        "end_month": "2016-07",
+        "aut": 0.394874980782447
+      },
+      {
+        "window_id": 27,
+        "start_idx": 27,
+        "end_idx": 38,
+        "start_month": "2015-09",
+        "end_month": "2016-08",
+        "aut": 0.3902830950438345
+      },
+      {
+        "window_id": 28,
+        "start_idx": 28,
+        "end_idx": 39,
+        "start_month": "2015-10",
+        "end_month": "2016-09",
+        "aut": 0.3897066196833048
+      },
+      {
+        "window_id": 29,
+        "start_idx": 29,
+        "end_idx": 40,
+        "start_month": "2015-11",
+        "end_month": "2016-10",
+        "aut": 0.38997116446574337
+      },
+      {
+        "window_id": 30,
+        "start_idx": 30,
+        "end_idx": 41,
+        "start_month": "2015-12",
+        "end_month": "2016-11",
+        "aut": 0.3893878951908853
+      },
+      {
+        "window_id": 31,
+        "start_idx": 31,
+        "end_idx": 42,
+        "start_month": "2016-01",
+        "end_month": "2016-12",
+        "aut": 0.3937234208046006
+      },
+      {
+        "window_id": 32,
+        "start_idx": 32,
+        "end_idx": 43,
+        "start_month": "2016-02",
+        "end_month": "2017-01",
+        "aut": 0.40318844585801833
+      },
+      {
+        "window_id": 33,
+        "start_idx": 33,
+        "end_idx": 44,
+        "start_month": "2016-03",
+        "end_month": "2017-02",
+        "aut": 0.4144012904608689
+      },
+      {
+        "window_id": 34,
+        "start_idx": 34,
+        "end_idx": 45,
+        "start_month": "2016-04",
+        "end_month": "2017-03",
+        "aut": 0.42303249143631944
+      },
+      {
+        "window_id": 35,
+        "start_idx": 35,
+        "end_idx": 46,
+        "start_month": "2016-05",
+        "end_month": "2017-04",
+        "aut": 0.43733096977638247
+      },
+      {
+        "window_id": 36,
+        "start_idx": 36,
+        "end_idx": 47,
+        "start_month": "2016-06",
+        "end_month": "2017-05",
+        "aut": 0.4498277925449724
+      },
+      {
+        "window_id": 37,
+        "start_idx": 37,
+        "end_idx": 48,
+        "start_month": "2016-07",
+        "end_month": "2017-06",
+        "aut": 0.4592053172975886
+      },
+      {
+        "window_id": 38,
+        "start_idx": 38,
+        "end_idx": 49,
+        "start_month": "2016-08",
+        "end_month": "2017-07",
+        "aut": 0.46639910658319916
+      },
+      {
+        "window_id": 39,
+        "start_idx": 39,
+        "end_idx": 50,
+        "start_month": "2016-09",
+        "end_month": "2017-08",
+        "aut": 0.464683478906033
+      },
+      {
+        "window_id": 40,
+        "start_idx": 40,
+        "end_idx": 51,
+        "start_month": "2016-10",
+        "end_month": "2017-09",
+        "aut": 0.4613947653435582
+      },
+      {
+        "window_id": 41,
+        "start_idx": 41,
+        "end_idx": 52,
+        "start_month": "2016-11",
+        "end_month": "2017-10",
+        "aut": 0.4669700028179316
+      },
+      {
+        "window_id": 42,
+        "start_idx": 42,
+        "end_idx": 53,
+        "start_month": "2016-12",
+        "end_month": "2017-11",
+        "aut": 0.473880459757017
+      },
+      {
+        "window_id": 43,
+        "start_idx": 43,
+        "end_idx": 54,
+        "start_month": "2017-01",
+        "end_month": "2017-12",
+        "aut": 0.46597157845386694
+      },
+      {
+        "window_id": 44,
+        "start_idx": 44,
+        "end_idx": 55,
+        "start_month": "2017-02",
+        "end_month": "2018-01",
+        "aut": 0.46128599563178097
+      },
+      {
+        "window_id": 45,
+        "start_idx": 45,
+        "end_idx": 56,
+        "start_month": "2017-03",
+        "end_month": "2018-02",
+        "aut": 0.4700228837881362
+      },
+      {
+        "window_id": 46,
+        "start_idx": 46,
+        "end_idx": 57,
+        "start_month": "2017-04",
+        "end_month": "2018-03",
+        "aut": 0.47221690477056816
+      },
+      {
+        "window_id": 47,
+        "start_idx": 47,
+        "end_idx": 58,
+        "start_month": "2017-05",
+        "end_month": "2018-04",
+        "aut": 0.4611645579111883
+      },
+      {
+        "window_id": 48,
+        "start_idx": 48,
+        "end_idx": 59,
+        "start_month": "2017-06",
+        "end_month": "2018-05",
+        "aut": 0.45240471063459464
+      },
+      {
+        "window_id": 49,
+        "start_idx": 49,
+        "end_idx": 60,
+        "start_month": "2017-07",
+        "end_month": "2018-06",
+        "aut": 0.45696914872176003
+      },
+      {
+        "window_id": 50,
+        "start_idx": 50,
+        "end_idx": 61,
+        "start_month": "2017-08",
+        "end_month": "2018-07",
+        "aut": 0.4673836409459538
+      },
+      {
+        "window_id": 51,
+        "start_idx": 51,
+        "end_idx": 62,
+        "start_month": "2017-09",
+        "end_month": "2018-08",
+        "aut": 0.4942223119549609
+      },
+      {
+        "window_id": 52,
+        "start_idx": 52,
+        "end_idx": 63,
+        "start_month": "2017-10",
+        "end_month": "2018-09",
+        "aut": 0.5075433438866276
+      },
+      {
+        "window_id": 53,
+        "start_idx": 53,
+        "end_idx": 64,
+        "start_month": "2017-11",
+        "end_month": "2018-10",
+        "aut": 0.4981032491594515
+      },
+      {
+        "window_id": 54,
+        "start_idx": 54,
+        "end_idx": 65,
+        "start_month": "2017-12",
+        "end_month": "2018-11",
+        "aut": 0.5128424473615684
+      },
+      {
+        "window_id": 55,
+        "start_idx": 55,
+        "end_idx": 66,
+        "start_month": "2018-01",
+        "end_month": "2018-12",
+        "aut": 0.5182915815607024
+      }
+    ]
+  },
+  "aut_fpr": 0.021434175892442633,
+  "rolling_fpr": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 55,
+    "mean": 0.021936518951767316,
+    "std": 0.002658318055857129,
+    "min": 0.018126454741406145,
+    "max": 0.02766528299907742,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2013-07",
+        "end_month": "2014-06",
+        "aut": 0.019718622583872577
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2013-08",
+        "end_month": "2014-07",
+        "aut": 0.020740175581494002
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2013-09",
+        "end_month": "2014-08",
+        "aut": 0.021939793691125285
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2013-10",
+        "end_month": "2014-09",
+        "aut": 0.023345856851437176
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2013-11",
+        "end_month": "2014-10",
+        "aut": 0.024860842522537317
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2013-12",
+        "end_month": "2014-11",
+        "aut": 0.026673836623985005
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2014-01",
+        "end_month": "2014-12",
+        "aut": 0.02757992760844744
+      },
+      {
+        "window_id": 8,
+        "start_idx": 8,
+        "end_idx": 19,
+        "start_month": "2014-02",
+        "end_month": "2015-01",
+        "aut": 0.02766528299907742
+      },
+      {
+        "window_id": 9,
+        "start_idx": 9,
+        "end_idx": 20,
+        "start_month": "2014-03",
+        "end_month": "2015-02",
+        "aut": 0.02720870087459548
+      },
+      {
+        "window_id": 10,
+        "start_idx": 10,
+        "end_idx": 21,
+        "start_month": "2014-04",
+        "end_month": "2015-03",
+        "aut": 0.026526367459787217
+      },
+      {
+        "window_id": 11,
+        "start_idx": 11,
+        "end_idx": 22,
+        "start_month": "2014-05",
+        "end_month": "2015-04",
+        "aut": 0.02609276230721018
+      },
+      {
+        "window_id": 12,
+        "start_idx": 12,
+        "end_idx": 23,
+        "start_month": "2014-06",
+        "end_month": "2015-05",
+        "aut": 0.025677996495918235
+      },
+      {
+        "window_id": 13,
+        "start_idx": 13,
+        "end_idx": 24,
+        "start_month": "2014-07",
+        "end_month": "2015-06",
+        "aut": 0.025293894969582273
+      },
+      {
+        "window_id": 14,
+        "start_idx": 14,
+        "end_idx": 25,
+        "start_month": "2014-08",
+        "end_month": "2015-07",
+        "aut": 0.025027884031079008
+      },
+      {
+        "window_id": 15,
+        "start_idx": 15,
+        "end_idx": 26,
+        "start_month": "2014-09",
+        "end_month": "2015-08",
+        "aut": 0.02454756507050998
+      },
+      {
+        "window_id": 16,
+        "start_idx": 16,
+        "end_idx": 27,
+        "start_month": "2014-10",
+        "end_month": "2015-09",
+        "aut": 0.0236305332945532
+      },
+      {
+        "window_id": 17,
+        "start_idx": 17,
+        "end_idx": 28,
+        "start_month": "2014-11",
+        "end_month": "2015-10",
+        "aut": 0.022900172826378948
+      },
+      {
+        "window_id": 18,
+        "start_idx": 18,
+        "end_idx": 29,
+        "start_month": "2014-12",
+        "end_month": "2015-11",
+        "aut": 0.022658744114875926
+      },
+      {
+        "window_id": 19,
+        "start_idx": 19,
+        "end_idx": 30,
+        "start_month": "2015-01",
+        "end_month": "2015-12",
+        "aut": 0.022731013566770934
+      },
+      {
+        "window_id": 20,
+        "start_idx": 20,
+        "end_idx": 31,
+        "start_month": "2015-02",
+        "end_month": "2016-01",
+        "aut": 0.022723696278540154
+      },
+      {
+        "window_id": 21,
+        "start_idx": 21,
+        "end_idx": 32,
+        "start_month": "2015-03",
+        "end_month": "2016-02",
+        "aut": 0.022646669903315056
+      },
+      {
+        "window_id": 22,
+        "start_idx": 22,
+        "end_idx": 33,
+        "start_month": "2015-04",
+        "end_month": "2016-03",
+        "aut": 0.022738539012665995
+      },
+      {
+        "window_id": 23,
+        "start_idx": 23,
+        "end_idx": 34,
+        "start_month": "2015-05",
+        "end_month": "2016-04",
+        "aut": 0.0232291481441924
+      },
+      {
+        "window_id": 24,
+        "start_idx": 24,
+        "end_idx": 35,
+        "start_month": "2015-06",
+        "end_month": "2016-05",
+        "aut": 0.023749625552319065
+      },
+      {
+        "window_id": 25,
+        "start_idx": 25,
+        "end_idx": 36,
+        "start_month": "2015-07",
+        "end_month": "2016-06",
+        "aut": 0.023525991707858542
+      },
+      {
+        "window_id": 26,
+        "start_idx": 26,
+        "end_idx": 37,
+        "start_month": "2015-08",
+        "end_month": "2016-07",
+        "aut": 0.023090685769336948
+      },
+      {
+        "window_id": 27,
+        "start_idx": 27,
+        "end_idx": 38,
+        "start_month": "2015-09",
+        "end_month": "2016-08",
+        "aut": 0.0229877333879963
+      },
+      {
+        "window_id": 28,
+        "start_idx": 28,
+        "end_idx": 39,
+        "start_month": "2015-10",
+        "end_month": "2016-09",
+        "aut": 0.02281790658722107
+      },
+      {
+        "window_id": 29,
+        "start_idx": 29,
+        "end_idx": 40,
+        "start_month": "2015-11",
+        "end_month": "2016-10",
+        "aut": 0.02251757930508559
+      },
+      {
+        "window_id": 30,
+        "start_idx": 30,
+        "end_idx": 41,
+        "start_month": "2015-12",
+        "end_month": "2016-11",
+        "aut": 0.02203063013972436
+      },
+      {
+        "window_id": 31,
+        "start_idx": 31,
+        "end_idx": 42,
+        "start_month": "2016-01",
+        "end_month": "2016-12",
+        "aut": 0.021418704968194296
+      },
+      {
+        "window_id": 32,
+        "start_idx": 32,
+        "end_idx": 43,
+        "start_month": "2016-02",
+        "end_month": "2017-01",
+        "aut": 0.02112105702551615
+      },
+      {
+        "window_id": 33,
+        "start_idx": 33,
+        "end_idx": 44,
+        "start_month": "2016-03",
+        "end_month": "2017-02",
+        "aut": 0.02061189566771042
+      },
+      {
+        "window_id": 34,
+        "start_idx": 34,
+        "end_idx": 45,
+        "start_month": "2016-04",
+        "end_month": "2017-03",
+        "aut": 0.01997853468180818
+      },
+      {
+        "window_id": 35,
+        "start_idx": 35,
+        "end_idx": 46,
+        "start_month": "2016-05",
+        "end_month": "2017-04",
+        "aut": 0.01975016912194929
+      },
+      {
+        "window_id": 36,
+        "start_idx": 36,
+        "end_idx": 47,
+        "start_month": "2016-06",
+        "end_month": "2017-05",
+        "aut": 0.019000452663455333
+      },
+      {
+        "window_id": 37,
+        "start_idx": 37,
+        "end_idx": 48,
+        "start_month": "2016-07",
+        "end_month": "2017-06",
+        "aut": 0.018729980064802882
+      },
+      {
+        "window_id": 38,
+        "start_idx": 38,
+        "end_idx": 49,
+        "start_month": "2016-08",
+        "end_month": "2017-07",
+        "aut": 0.01949424036333709
+      },
+      {
+        "window_id": 39,
+        "start_idx": 39,
+        "end_idx": 50,
+        "start_month": "2016-09",
+        "end_month": "2017-08",
+        "aut": 0.01953149546335577
+      },
+      {
+        "window_id": 40,
+        "start_idx": 40,
+        "end_idx": 51,
+        "start_month": "2016-10",
+        "end_month": "2017-09",
+        "aut": 0.01945644744347095
+      },
+      {
+        "window_id": 41,
+        "start_idx": 41,
+        "end_idx": 52,
+        "start_month": "2016-11",
+        "end_month": "2017-10",
+        "aut": 0.019749051900184517
+      },
+      {
+        "window_id": 42,
+        "start_idx": 42,
+        "end_idx": 53,
+        "start_month": "2016-12",
+        "end_month": "2017-11",
+        "aut": 0.01990346838408754
+      },
+      {
+        "window_id": 43,
+        "start_idx": 43,
+        "end_idx": 54,
+        "start_month": "2017-01",
+        "end_month": "2017-12",
+        "aut": 0.02015947277098431
+      },
+      {
+        "window_id": 44,
+        "start_idx": 44,
+        "end_idx": 55,
+        "start_month": "2017-02",
+        "end_month": "2018-01",
+        "aut": 0.020031116742611817
+      },
+      {
+        "window_id": 45,
+        "start_idx": 45,
+        "end_idx": 56,
+        "start_month": "2017-03",
+        "end_month": "2018-02",
+        "aut": 0.01905503950290943
+      },
+      {
+        "window_id": 46,
+        "start_idx": 46,
+        "end_idx": 57,
+        "start_month": "2017-04",
+        "end_month": "2018-03",
+        "aut": 0.018126454741406145
+      },
+      {
+        "window_id": 47,
+        "start_idx": 47,
+        "end_idx": 58,
+        "start_month": "2017-05",
+        "end_month": "2018-04",
+        "aut": 0.018976097553277047
+      },
+      {
+        "window_id": 48,
+        "start_idx": 48,
+        "end_idx": 59,
+        "start_month": "2017-06",
+        "end_month": "2018-05",
+        "aut": 0.02007043030434839
+      },
+      {
+        "window_id": 49,
+        "start_idx": 49,
+        "end_idx": 60,
+        "start_month": "2017-07",
+        "end_month": "2018-06",
+        "aut": 0.019452512655706303
+      },
+      {
+        "window_id": 50,
+        "start_idx": 50,
+        "end_idx": 61,
+        "start_month": "2017-08",
+        "end_month": "2018-07",
+        "aut": 0.018735212824901582
+      },
+      {
+        "window_id": 51,
+        "start_idx": 51,
+        "end_idx": 62,
+        "start_month": "2017-09",
+        "end_month": "2018-08",
+        "aut": 0.01869134725599744
+      },
+      {
+        "window_id": 52,
+        "start_idx": 52,
+        "end_idx": 63,
+        "start_month": "2017-10",
+        "end_month": "2018-09",
+        "aut": 0.018965926100799113
+      },
+      {
+        "window_id": 53,
+        "start_idx": 53,
+        "end_idx": 64,
+        "start_month": "2017-11",
+        "end_month": "2018-10",
+        "aut": 0.01933299526376375
+      },
+      {
+        "window_id": 54,
+        "start_idx": 54,
+        "end_idx": 65,
+        "start_month": "2017-12",
+        "end_month": "2018-11",
+        "aut": 0.019401102201253687
+      },
+      {
+        "window_id": 55,
+        "start_idx": 55,
+        "end_idx": 66,
+        "start_month": "2018-01",
+        "end_month": "2018-12",
+        "aut": 0.019887157419877777
+      }
+    ]
+  },
+  "random_f1": 0.8471916151572157,
+  "gap": 0.2322091695970654,
+  "conditional_gap_ci95": [
+    0.1971589071955003,
+    0.27344826997779786
+  ]
+}

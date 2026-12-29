@@ -1,5 +1,23 @@
 {
-  "D1": {"folder": "gen_apigraph_drebin", "train_year": 2012, "last_year": 2018},
-  "D2": {"folder": "gen_androzoo_drebin", "train_year": 2019, "last_year": 2021},
-  "D3": {"folder": "lamda_baseline_2013_2025", "train_year": 2021, "last_year": 2023}
+  "D1": {
+    "folder": "gen_apigraph_drebin",
+    "train_year": 2012,
+    "last_year": 2018,
+    "validation_months": 6,
+    "calibration_ratio": 0.2,
+    "monitoring_ratio": 0.1
+  },
+  "D2": {
+    "folder": "gen_androzoo_drebin",
+    "train_year": 2019,
+    "last_year": 2021,
+    "validation_months": 6,
+    "calibration_ratio": 0.2,
+    "monitoring_ratio": 0.1
+  },
+  "D3": {
+    "folder": "lamda_baseline_2013_2025",
+    "train_year": 2021,
+    "last_year": 2023
+  }
 }

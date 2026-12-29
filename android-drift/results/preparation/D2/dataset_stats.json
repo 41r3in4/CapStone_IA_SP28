@@ -1,0 +1,14 @@
+{
+  "raw": 100054,
+  "kept": 47928,
+  "removed": 52126,
+  "family_conflicts": 2134,
+  "malware": 3371,
+  "benign": 44557,
+  "features": 16978,
+  "families_mapped": 168,
+  "family_verified": true,
+  "csr_bytes": 2342960988,
+  "rss_bytes": 4918124544,
+  "peak_process_bytes": 4918853632
+}

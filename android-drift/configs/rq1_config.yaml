@@ -1,0 +1,34 @@
+# Cấu hình Mô-đun AUT & Kiểm thử C1–C3 — Đề tài IA27SP-08 (Đề cương bản 12/2026)
+# Tham chiếu: Mục 6.2–6.3 (Bảng 3, Bảng 4), Mục 6.7 (PT. 5), Bảng 10 (Giai đoạn Chuẩn bị: Thịnh, Huyền)
+
+experiment:
+  name: "IA27SP-08_Preparation_AUT_and_C1_C3"
+  seed: 42                           # Giai đoạn Chuẩn bị & tái lập lần đầu
+
+tesseract_protocol:
+  initial_train_months: 12           # D1: 2012, D2: 2019, D3: 2021 (Bảng 3)
+  validation_months:
+    D1: 6                            # 01–06/2013 tách riêng khỏi 66 tháng kiểm thử (Bảng 3)
+    D2: 6                            # 01–06/2020 tách riêng khỏi 18 tháng kiểm thử (Bảng 3)
+    D3: 0                            # 24 tháng kiểm thử 2022–2023 dùng siêu tham số D2 (Bảng 3)
+  calibration_ratio: 0.20            # Tập hiệu chỉnh C = 20% dữ liệu train ban đầu (Mục 6.4)
+  monitoring_ratio: 0.10             # Tập giám sát V = 10% phân tầng mỗi tháng (Mục 6.7)
+  test_window_months: 1              # Cửa sổ kiểm thử mỗi 1 tháng (C2)
+  # D1/D2 retain their natural prevalence. Numeric target applies to D3 only.
+  target_malware_ratio: 0.10         # Tỉ lệ mã độc mục tiêu ~10% (C3)
+  malware_ratio_tolerance: 0.05      # Biên độ kiểm soát C3 (±5%)
+  deduplicate_policy: "earliest"     # Giữ lần xuất hiện sớm nhất của mỗi vector (Bảng 4)
+  fail_fast: true                    # Dừng chạy ngay nếu vi phạm C1–C3 hoặc rò rỉ dữ liệu (Bảng 4)
+
+aut:
+  horizons: [12, 24, null]           # AUT 12 tháng đầu, 24 tháng và toàn chuỗi kiểm thử (PT. 5)
+  rolling_window_months: 12          # Báo cáo thêm AUT theo từng cửa sổ 12 tháng: mean ± std (Bảng 4)
+  rolling_step: 1                    # 1 = trượt từng tháng; 12 = từng năm không chồng lấn
+
+scope:
+  datasets:
+    - "D1_APIGraph_2012_2018"
+    - "D2_AndroZoo_2019_2021"
+    - "D3_LAMDA_2021_2023"
+  primary_model: "HiCon"             # Mô hình tương phản phân cấp của Chen et al. (bắt buộc — Mục 6.4)
+  static_reference_model: "Drebin-SVM"  # Tham chiếu tĩnh ở RQ1 (Bảng 2, Mục 6.4)

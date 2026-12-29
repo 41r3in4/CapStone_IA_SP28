@@ -1,0 +1,228 @@
+{
+  "dataset": "D2",
+  "model": "chen",
+  "seed": 42,
+  "train_size": 18908,
+  "test_months": 18,
+  "protocol": "V2",
+  "epochs": 1,
+  "device": "cpu",
+  "Random": {
+    "train_seconds": 24.124780800004373,
+    "backend": "SimpleEncClassifier"
+  },
+  "B0": {
+    "train_seconds": 25.69089510000049,
+    "backend": "SimpleEncClassifier"
+  },
+  "aut_f1": 0.0,
+  "rolling_f1": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 7,
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2020-07",
+        "end_month": "2021-06",
+        "aut": 0.0
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2020-08",
+        "end_month": "2021-07",
+        "aut": 0.0
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2020-09",
+        "end_month": "2021-08",
+        "aut": 0.0
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2020-10",
+        "end_month": "2021-09",
+        "aut": 0.0
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2020-11",
+        "end_month": "2021-10",
+        "aut": 0.0
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2020-12",
+        "end_month": "2021-11",
+        "aut": 0.0
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2021-01",
+        "end_month": "2021-12",
+        "aut": 0.0
+      }
+    ]
+  },
+  "aut_fnr": 1.0,
+  "rolling_fnr": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 7,
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2020-07",
+        "end_month": "2021-06",
+        "aut": 1.0
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2020-08",
+        "end_month": "2021-07",
+        "aut": 1.0
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2020-09",
+        "end_month": "2021-08",
+        "aut": 1.0
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2020-10",
+        "end_month": "2021-09",
+        "aut": 1.0
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2020-11",
+        "end_month": "2021-10",
+        "aut": 1.0
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2020-12",
+        "end_month": "2021-11",
+        "aut": 1.0
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2021-01",
+        "end_month": "2021-12",
+        "aut": 1.0
+      }
+    ]
+  },
+  "aut_fpr": 0.0,
+  "rolling_fpr": {
+    "window_months": 12,
+    "step": 1,
+    "n_windows": 7,
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "windows": [
+      {
+        "window_id": 1,
+        "start_idx": 1,
+        "end_idx": 12,
+        "start_month": "2020-07",
+        "end_month": "2021-06",
+        "aut": 0.0
+      },
+      {
+        "window_id": 2,
+        "start_idx": 2,
+        "end_idx": 13,
+        "start_month": "2020-08",
+        "end_month": "2021-07",
+        "aut": 0.0
+      },
+      {
+        "window_id": 3,
+        "start_idx": 3,
+        "end_idx": 14,
+        "start_month": "2020-09",
+        "end_month": "2021-08",
+        "aut": 0.0
+      },
+      {
+        "window_id": 4,
+        "start_idx": 4,
+        "end_idx": 15,
+        "start_month": "2020-10",
+        "end_month": "2021-09",
+        "aut": 0.0
+      },
+      {
+        "window_id": 5,
+        "start_idx": 5,
+        "end_idx": 16,
+        "start_month": "2020-11",
+        "end_month": "2021-10",
+        "aut": 0.0
+      },
+      {
+        "window_id": 6,
+        "start_idx": 6,
+        "end_idx": 17,
+        "start_month": "2020-12",
+        "end_month": "2021-11",
+        "aut": 0.0
+      },
+      {
+        "window_id": 7,
+        "start_idx": 7,
+        "end_idx": 18,
+        "start_month": "2021-01",
+        "end_month": "2021-12",
+        "aut": 0.0
+      }
+    ]
+  },
+  "random_f1": 0.0,
+  "gap": 0.0,
+  "conditional_gap_ci95": [
+    0.0,
+    0.0
+  ]
+}

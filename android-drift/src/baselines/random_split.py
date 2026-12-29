@@ -469,3 +469,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def matched_v2(split, labels, seed):
+    import numpy as np
+    from src.evaluation.tesseract_protocol import create_stratified_random_split
+    pool = np.concatenate([split.train_indices] + [ix for _,_,ix in split.test_windows])
+    train, test = create_stratified_random_split(labels[pool], len(split.train_indices), seed)
+    return pool[train], pool[test]

@@ -20,3 +20,10 @@ results/logs/*
 !results/logs/.gitkeep
 experiments/*/
 .ipynb_checkpoints/
+
+.venv-chen/
+vendor/active-learning/
+results/preparation/*/split_s*.csv
+results/preparation/D3/sample*.csv
+results/v2/*/predictions.csv
+results/v2/*/*.pt

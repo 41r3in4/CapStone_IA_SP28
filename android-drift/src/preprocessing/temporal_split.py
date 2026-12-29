@@ -183,3 +183,29 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def split_v2(df, config, seed):
+    import pandas as pd
+    import numpy as np
+    from src.evaluation.tesseract_protocol import create_temporal_splits, validate_tesseract_constraints
+    year = config["train_year"]
+    if "vector_sha256" in df and (df.vector_sha256.isna().any() or not df.vector_sha256.is_unique):
+        raise ValueError("Duplicate or missing vector fingerprint")
+    expected = pd.period_range(f"{year}-12", f"{config['last_year']}-12", freq="M")
+    if sorted(df.timestamp.dt.to_period("M").unique()) != list(expected) or not df.sample_id.is_unique:
+        raise ValueError("V2 calendar or ID mismatch")
+    # A single annual NPZ is represented by its end date, never by 12 observed files.
+    split = create_temporal_splits(df, initial_train_months=1, seed=seed,
+        **{k:config[k] for k in ("validation_months","calibration_ratio","monitoring_ratio")})
+    def frames(windows):
+        return [(i,m,df.iloc[ix]) for i,m,ix in windows]
+    groups = [split.train_indices, split.calibration_indices]
+    for windows in (split.validation_windows, split.test_windows, split.monitoring_windows):
+        groups.extend(ix for _,_,ix in windows)
+    if not np.array_equal(np.sort(np.concatenate(groups)), np.arange(len(df))):
+        raise ValueError("Incomplete or overlapping V2 split")
+    validate_tesseract_constraints(df.iloc[split.train_indices], frames(split.test_windows),
+        calibration_df=df.iloc[split.calibration_indices], validation_windows=frames(split.validation_windows),
+        monitoring_windows=frames(split.monitoring_windows), target_malware_ratio=None, fail_fast=True)
+    return split

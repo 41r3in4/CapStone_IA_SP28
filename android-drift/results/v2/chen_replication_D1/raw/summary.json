@@ -1,0 +1,12 @@
+{
+  "mode": "full",
+  "test_months": 72,
+  "updates": 71,
+  "labels": 14200,
+  "initial_train_seconds": 355.669,
+  "mean_encoder_update_seconds": 268.197676056338,
+  "mean_monthly_F1_pct": 92.18908816217895,
+  "reference_pct": 92.72,
+  "difference_pp": -0.5309118378210513,
+  "within_2pp": true
+}

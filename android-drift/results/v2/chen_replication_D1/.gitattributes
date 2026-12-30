@@ -1,0 +1,4 @@
+*.csv text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf
+raw/* -text !eol

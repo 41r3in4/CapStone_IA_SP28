@@ -2,6 +2,12 @@
 
 Phát hiện mã độc Android bền vững trước trôi dạt khái niệm.
 
+## Review 1 V2 — Tái lập Chen trên D1
+
+Nhóm đạt F1 trung bình **92,19%** trên 72 tháng, thấp hơn công bố 0,53 điểm phần trăm và đạt ngưỡng tái lập của MT1. Lượt chạy có 71 lần cập nhật và 14.200 truy vấn nhãn. Kết quả này được đánh giá riêng với B0 tĩnh của RQ1.
+
+[Báo cáo PDF](android-drift/docs/Chen_D1_Review1.pdf) · [Excel](android-drift/results/v2/chen_replication_D1/Chen_D1.xlsx) · [Số liệu và nhật ký](android-drift/results/v2/chen_replication_D1/README.md) · [Hướng dẫn cho nhóm](android-drift/docs/CHEN_D1.md)
+
 ## Chạy và đánh giá các baseline
 
 1. [Chia dữ liệu](android-drift/docs/DATA_SPLITTING.md) để tạo tập Random và Temporal từ cùng nguồn.

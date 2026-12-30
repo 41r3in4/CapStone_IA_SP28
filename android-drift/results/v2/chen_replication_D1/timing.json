@@ -1,0 +1,20 @@
+{
+  "elapsed_s": 23135.642356157303,
+  "initial_train_s": 355.669,
+  "updates": 71,
+  "encoder_s": {
+    "mean": 268.197676056338,
+    "median": 184.26,
+    "total": 19042.035,
+    "minimum": 150.083,
+    "maximum": 2871.972
+  },
+  "cycle_s": {
+    "mean": 320.83091549295773,
+    "median": 225.232,
+    "total": 22778.995,
+    "minimum": 169.291,
+    "maximum": 2939.054
+  },
+  "outside_training_s": 3737.938
+}
